@@ -1,0 +1,62 @@
+{
+  "run_name": "Уровень 2А — Frozen bge-small-en-v1.5 + MLP | Enriched (Text+Meta)",
+  "short_name": "Frozen bge-small-en-v1.5 + MLP | Enriched (Text+Meta)",
+  "family": "frozen_embeddings",
+  "classifier": "MLP",
+  "encoder_name": "BAAI/bge-small-en-v1.5",
+  "desc_mode": "enriched",
+  "input_mode": "Text+Meta",
+  "dev_metrics": {
+    "macro_f1": 0.9060738077282195,
+    "micro_f1": 0.89749430523918,
+    "weighted_f1": 0.8933764267065352,
+    "example_f1": 0.9197777777777776,
+    "jaccard_samples": 0.8905555555555557,
+    "subset_accuracy": 0.7933333333333333,
+    "hamming_loss": 0.02142857142857143,
+    "macro_map": 0.9440792136552109,
+    "lrap": 0.9532261904761903,
+    "n": 150,
+    "fallback_rows": 3
+  },
+  "test_metrics": {
+    "macro_f1": 0.8428609935687462,
+    "micro_f1": 0.8591065292096219,
+    "weighted_f1": 0.8553936556564639,
+    "example_f1": 0.8783174603174604,
+    "jaccard_samples": 0.8397222222222223,
+    "subset_accuracy": 0.72,
+    "hamming_loss": 0.029285714285714286,
+    "macro_map": 0.9295094759729826,
+    "lrap": 0.9418769841269841,
+    "n": 300,
+    "fallback_rows": 15,
+    "dev_fallback_rows": 3,
+    "macro_f1_no_fallback": 0.8331833182008784,
+    "example_f1_no_fallback": 0.8433174603174604
+  },
+  "thresholds": {
+    "knee_dominant": 0.72,
+    "hip_dominant": 0.84,
+    "lunge_unilateral": 0.16,
+    "horizontal_push": 0.4,
+    "vertical_push": 0.8,
+    "horizontal_pull": 0.16,
+    "vertical_pull": 0.57,
+    "core_flexion_ext": 0.47,
+    "core_anti_movement": 0.15,
+    "rotation_spiral": 0.28,
+    "carry_locomotion": 0.71,
+    "explosive_plyometric": 0.21,
+    "mobility_stretch": 0.45,
+    "local_isolation": 0.44
+  },
+  "artifact_mb": 1.4309911727905273,
+  "artifact_path": "research\\artifacts\\models\\embeddings_head.joblib",
+  "embedding_cache": {
+    "encoder_name": "BAAI/bge-small-en-v1.5",
+    "cache_path": "research\\data\\caches\\embeddings_cache.npz",
+    "embedding_dim": 384,
+    "n_rows": 2909
+  }
+}

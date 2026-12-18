@@ -1,0 +1,601 @@
+﻿profile_id,level,duration,combo,target_muscles,equipment_profile,equipment,injury_profile,injuries,goal,preferred_patterns,expected_slots
+P0001,Beginner,30,shoulders,Shoulders,bodyweight,,spine,Spine (Позвоночник),strength,vertical_push;horizontal_push,1
+P0002,Intermediate,30,chest,Chest,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_push;vertical_push;local_isolation,1
+P0003,Expert,60,chest_back,Chest;Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,conditioning,horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,4
+P0004,Expert,120,chest,Chest,bodyweight,,spine,Spine (Позвоночник),mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,8
+P0005,Expert,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,bodyweight,,knee,Knee (Колени),strength,horizontal_push;vertical_pull;local_isolation,8
+P0006,Expert,30,chest,Chest,bodyweight,,shoulder,Shoulder (Плечи),hypertrophy,horizontal_push;vertical_push;local_isolation,1
+P0007,Expert,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),conditioning,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion,4
+P0008,Beginner,90,chest_back,Chest;Middle Back,bodyweight,,none,,mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,7
+P0009,Expert,120,quads,Quadriceps,bodyweight,,shoulder,Shoulder (Плечи),strength,knee_dominant;lunge_unilateral,8
+P0010,Beginner,45,chest,Chest,bodyweight,,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_push;local_isolation,3
+P0011,Intermediate,45,arms,Biceps;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),conditioning,local_isolation;carry_locomotion;explosive_plyometric,3
+P0012,Expert,60,push_upper,Chest;Shoulders;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,4
+P0013,Intermediate,90,legs_3,Quadriceps;Hamstrings;Glutes,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),strength,knee_dominant;hip_dominant;lunge_unilateral,7
+P0014,Intermediate,90,legs_4,Quadriceps;Hamstrings;Glutes;Calves,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),hypertrophy,knee_dominant;hip_dominant;lunge_unilateral;local_isolation,7
+P0015,Expert,60,shoulders,Shoulders,bodyweight,,shoulder,Shoulder (Плечи),conditioning,vertical_push;horizontal_push;carry_locomotion;explosive_plyometric,4
+P0016,Intermediate,60,quads,Quadriceps,bodyweight,,spine,Spine (Позвоночник),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,5
+P0017,Intermediate,30,back,Middle Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,horizontal_pull;vertical_pull,1
+P0018,Beginner,45,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),hypertrophy,horizontal_push;vertical_push;local_isolation,3
+P0019,Expert,45,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,2
+P0020,Expert,60,pull_upper,Middle Back;Lats;Biceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),mobility,horizontal_pull;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,4
+P0021,Intermediate,30,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),strength,vertical_push;horizontal_push,1
+P0022,Expert,60,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,4
+P0023,Intermediate,90,pull_upper,Middle Back;Lats;Biceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,7
+P0024,Expert,120,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,mobility,horizontal_pull;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,8
+P0025,Expert,60,legs_3,Quadriceps;Hamstrings;Glutes,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,knee_dominant;hip_dominant;lunge_unilateral,4
+P0026,Beginner,45,push_upper,Chest;Shoulders;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_push;local_isolation,3
+P0027,Beginner,90,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,7
+P0028,Beginner,90,back,Middle Back,bodyweight,,shoulder,Shoulder (Плечи),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,7
+P0029,Intermediate,90,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,horizontal_push;vertical_push;local_isolation,7
+P0030,Intermediate,60,chest_back,Chest;Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,5
+P0031,Intermediate,60,legs_3,Quadriceps;Hamstrings;Glutes,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,5
+P0032,Intermediate,30,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,1
+P0033,Expert,90,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),strength,horizontal_push;vertical_push,5
+P0034,Expert,30,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_push;local_isolation,1
+P0035,Beginner,60,core,Abdominals;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,core_anti_movement;rotation_spiral;core_flexion_ext;carry_locomotion;explosive_plyometric,5
+P0036,Beginner,90,chest_back,Chest;Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,7
+P0037,Intermediate,120,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),strength,horizontal_push;vertical_push,10
+P0038,Expert,45,chest_back,Chest;Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,2
+P0039,Beginner,60,legs_4,Quadriceps;Hamstrings;Glutes;Calves,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,5
+P0040,Beginner,45,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,3
+P0041,Intermediate,90,full_body,Chest;Middle Back;Quadriceps;Abdominals,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement,7
+P0042,Intermediate,90,push_upper,Chest;Shoulders;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_push;vertical_push;local_isolation,7
+P0043,Expert,120,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,8
+P0044,Expert,60,legs_4,Quadriceps;Hamstrings;Glutes;Calves,bodyweight,,spine,Spine (Позвоночник),mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,4
+P0045,Expert,45,arms,Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,local_isolation,2
+P0046,Intermediate,30,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),hypertrophy,horizontal_push;vertical_push;local_isolation,1
+P0047,Beginner,90,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,conditioning,horizontal_pull;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,7
+P0048,Intermediate,90,core,Abdominals;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,core_anti_movement;rotation_spiral;core_flexion_ext;mobility_stretch,7
+P0049,Expert,90,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,knee_dominant;lunge_unilateral,5
+P0050,Intermediate,60,posterior,Hamstrings;Glutes;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),hypertrophy,hip_dominant;horizontal_pull;core_anti_movement;local_isolation,5
+P0051,Intermediate,120,legs_3,Quadriceps;Hamstrings;Glutes,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,10
+P0052,Expert,45,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,2
+P0053,Beginner,30,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),strength,horizontal_pull;vertical_pull,1
+P0054,Intermediate,60,legs_4,Quadriceps;Hamstrings;Glutes;Calves,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,hypertrophy,knee_dominant;hip_dominant;lunge_unilateral;local_isolation,5
+P0055,Expert,30,back,Middle Back,bodyweight,,knee,Knee (Колени),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,1
+P0056,Expert,60,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,4
+P0057,Beginner,60,core,Abdominals;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,core_anti_movement;rotation_spiral;core_flexion_ext,5
+P0058,Expert,120,posterior,Hamstrings;Glutes;Lower Back,bodyweight,,none,,hypertrophy,hip_dominant;horizontal_pull;core_anti_movement;local_isolation,8
+P0059,Beginner,60,legs_4,Quadriceps;Hamstrings;Glutes;Calves,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,5
+P0060,Intermediate,120,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,10
+P0061,Beginner,90,shoulders,Shoulders,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,vertical_push;horizontal_push,7
+P0062,Expert,45,quads,Quadriceps,bodyweight,,spine,Spine (Позвоночник),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,2
+P0063,Intermediate,90,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,7
+P0064,Intermediate,60,chest_back,Chest;Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,5
+P0065,Expert,90,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,horizontal_pull;vertical_pull,5
+P0066,Beginner,60,core,Abdominals;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),hypertrophy,core_anti_movement;rotation_spiral;core_flexion_ext;local_isolation,5
+P0067,Beginner,120,legs_3,Quadriceps;Hamstrings;Glutes,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,10
+P0068,Beginner,45,core,Abdominals;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,mobility,core_anti_movement;rotation_spiral;core_flexion_ext;mobility_stretch,3
+P0069,Expert,60,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,knee_dominant;lunge_unilateral,4
+P0070,Expert,30,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0071,Expert,120,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,8
+P0072,Intermediate,45,posterior,Hamstrings;Glutes;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,hip_dominant;horizontal_pull;core_anti_movement;mobility_stretch,3
+P0073,Intermediate,45,chest_back,Chest;Middle Back,bodyweight,,spine,Spine (Позвоночник),strength,horizontal_push;horizontal_pull;core_anti_movement,3
+P0074,Beginner,30,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,1
+P0075,Intermediate,45,arms,Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),conditioning,local_isolation;carry_locomotion;explosive_plyometric,3
+P0076,Beginner,30,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,1
+P0077,Intermediate,120,posterior,Hamstrings;Glutes;Lower Back,bodyweight,,shoulder,Shoulder (Плечи),strength,hip_dominant;horizontal_pull;core_anti_movement,10
+P0078,Beginner,60,legs_4,Quadriceps;Hamstrings;Glutes;Calves,bodyweight,,spine,Spine (Позвоночник),hypertrophy,knee_dominant;hip_dominant;lunge_unilateral;local_isolation,5
+P0079,Intermediate,30,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,1
+P0080,Intermediate,90,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,horizontal_push;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,7
+P0081,Intermediate,45,arms,Biceps;Triceps,bodyweight,,spine,Spine (Позвоночник),strength,local_isolation,3
+P0082,Beginner,30,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,hypertrophy,knee_dominant;lunge_unilateral;local_isolation,1
+P0083,Beginner,90,posterior,Hamstrings;Glutes;Lower Back,bodyweight,,knee,Knee (Колени),conditioning,hip_dominant;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,7
+P0084,Expert,60,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,4
+P0085,Beginner,30,shoulders,Shoulders,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,vertical_push;horizontal_push,1
+P0086,Intermediate,45,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_push;local_isolation,3
+P0087,Intermediate,60,arms,Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),conditioning,local_isolation;carry_locomotion;explosive_plyometric,5
+P0088,Beginner,45,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,3
+P0089,Intermediate,120,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,strength,horizontal_pull;vertical_pull,10
+P0090,Intermediate,45,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,3
+P0091,Expert,30,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,1
+P0092,Intermediate,120,chest_back,Chest;Middle Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,10
+P0093,Expert,45,arms,Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,local_isolation,2
+P0094,Beginner,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;local_isolation,5
+P0095,Intermediate,45,legs_3,Quadriceps;Hamstrings;Glutes,bodyweight,,none,,conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,3
+P0096,Intermediate,90,posterior,Hamstrings;Glutes;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,mobility,hip_dominant;horizontal_pull;core_anti_movement;mobility_stretch,7
+P0097,Intermediate,60,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,horizontal_push;vertical_pull;local_isolation,5
+P0098,Expert,30,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,1
+P0099,Intermediate,30,chest,Chest,bodyweight,,spine,Spine (Позвоночник),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,1
+P0100,Expert,45,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,2
+P0101,Intermediate,60,pull_upper,Middle Back;Lats;Biceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,strength,horizontal_pull;vertical_pull;local_isolation,5
+P0102,Intermediate,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),hypertrophy,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;local_isolation,5
+P0103,Intermediate,45,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,3
+P0104,Intermediate,90,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,7
+P0105,Beginner,120,legs_4,Quadriceps;Hamstrings;Glutes;Calves,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,strength,knee_dominant;hip_dominant;lunge_unilateral,10
+P0106,Intermediate,30,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,1
+P0107,Intermediate,60,core,Abdominals;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),conditioning,core_anti_movement;rotation_spiral;core_flexion_ext;carry_locomotion;explosive_plyometric,5
+P0108,Beginner,120,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,mobility,horizontal_pull;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,10
+P0109,Intermediate,45,core,Abdominals;Lower Back,bodyweight,,none,,strength,core_anti_movement;rotation_spiral;core_flexion_ext,3
+P0110,Beginner,60,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,hypertrophy,knee_dominant;lunge_unilateral;local_isolation,5
+P0111,Beginner,60,push_upper,Chest;Shoulders;Triceps,bodyweight,,none,,conditioning,horizontal_push;vertical_push;local_isolation;carry_locomotion;explosive_plyometric,5
+P0112,Intermediate,90,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,bodyweight,,spine,Spine (Позвоночник),mobility,horizontal_push;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,7
+P0113,Beginner,90,arms,Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,local_isolation,7
+P0114,Beginner,30,back,Middle Back,bodyweight,,none,,hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0115,Beginner,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion,5
+P0116,Beginner,90,push_upper,Chest;Shoulders;Triceps,bodyweight,,spine,Spine (Позвоночник),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,7
+P0117,Intermediate,60,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),strength,horizontal_pull;vertical_pull,5
+P0118,Beginner,45,arms,Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,local_isolation,3
+P0119,Intermediate,60,pull_upper,Middle Back;Lats;Biceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),conditioning,horizontal_pull;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,5
+P0120,Beginner,45,quads,Quadriceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,3
+P0121,Intermediate,90,posterior,Hamstrings;Glutes;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,strength,hip_dominant;horizontal_pull;core_anti_movement,7
+P0122,Expert,30,quads,Quadriceps,bodyweight,,knee,Knee (Колени),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,1
+P0123,Intermediate,60,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,5
+P0124,Beginner,90,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,7
+P0125,Expert,45,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),strength,knee_dominant;lunge_unilateral,2
+P0126,Expert,90,arms,Biceps;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),hypertrophy,local_isolation,5
+P0127,Expert,90,chest,Chest,bodyweight,,none,,conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,5
+P0128,Intermediate,45,chest_back,Chest;Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,3
+P0129,Beginner,120,pull_upper,Middle Back;Lats;Biceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,horizontal_pull;vertical_pull;local_isolation,10
+P0130,Expert,30,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0131,Beginner,120,arms,Biceps;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),conditioning,local_isolation;carry_locomotion;explosive_plyometric,10
+P0132,Expert,60,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,4
+P0133,Expert,90,full_body,Chest;Middle Back;Quadriceps;Abdominals,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),strength,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement,5
+P0134,Expert,60,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,4
+P0135,Intermediate,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),conditioning,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion,5
+P0136,Intermediate,60,arms,Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,local_isolation;mobility_stretch;core_anti_movement,5
+P0137,Beginner,30,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,knee_dominant;lunge_unilateral,1
+P0138,Beginner,60,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_push;local_isolation,5
+P0139,Intermediate,60,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,bodyweight,,knee,Knee (Колени),conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,5
+P0140,Intermediate,90,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,7
+P0141,Beginner,90,arms,Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,local_isolation,7
+P0142,Expert,30,shoulders,Shoulders,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,vertical_push;horizontal_push;local_isolation,1
+P0143,Intermediate,30,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,1
+P0144,Intermediate,30,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,1
+P0145,Beginner,120,core,Abdominals;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),strength,core_anti_movement;rotation_spiral;core_flexion_ext,10
+P0146,Expert,45,chest_back,Chest;Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,2
+P0147,Beginner,120,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,10
+P0148,Intermediate,60,legs_3,Quadriceps;Hamstrings;Glutes,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,5
+P0149,Expert,120,legs_3,Quadriceps;Hamstrings;Glutes,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),strength,knee_dominant;hip_dominant;lunge_unilateral,8
+P0150,Beginner,60,arms,Biceps;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),hypertrophy,local_isolation,5
+P0151,Expert,60,arms,Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,conditioning,local_isolation;carry_locomotion;explosive_plyometric,4
+P0152,Beginner,60,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,5
+P0153,Expert,60,chest,Chest,bodyweight,,spine,Spine (Позвоночник),strength,horizontal_push;vertical_push,4
+P0154,Beginner,60,legs_3,Quadriceps;Hamstrings;Glutes,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),hypertrophy,knee_dominant;hip_dominant;lunge_unilateral;local_isolation,5
+P0155,Expert,60,arms,Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),conditioning,local_isolation;carry_locomotion;explosive_plyometric,4
+P0156,Intermediate,90,legs_3,Quadriceps;Hamstrings;Glutes,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,7
+P0157,Expert,90,pull_upper,Middle Back;Lats;Biceps,bodyweight,,spine,Spine (Позвоночник),strength,horizontal_pull;vertical_pull;local_isolation,5
+P0158,Intermediate,45,chest,Chest,bodyweight,,none,,hypertrophy,horizontal_push;vertical_push;local_isolation,3
+P0159,Beginner,60,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),conditioning,horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,5
+P0160,Beginner,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,5
+P0161,Intermediate,60,posterior,Hamstrings;Glutes;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,hip_dominant;horizontal_pull;core_anti_movement,5
+P0162,Expert,30,back,Middle Back,bodyweight,,spine,Spine (Позвоночник),hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0163,Expert,120,core,Abdominals;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),conditioning,core_anti_movement;rotation_spiral;core_flexion_ext;carry_locomotion;explosive_plyometric,8
+P0164,Expert,45,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,2
+P0165,Beginner,30,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,vertical_push;horizontal_push,1
+P0166,Intermediate,45,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,hypertrophy,vertical_push;horizontal_push;local_isolation,3
+P0167,Expert,30,chest,Chest,bodyweight,,none,,conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,1
+P0168,Beginner,45,push_upper,Chest;Shoulders;Triceps,bodyweight,,shoulder,Shoulder (Плечи),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,3
+P0169,Expert,30,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,vertical_push;horizontal_push,1
+P0170,Expert,45,chest,Chest,bodyweight,,shoulder,Shoulder (Плечи),hypertrophy,horizontal_push;vertical_push;local_isolation,2
+P0171,Expert,120,pull_upper,Middle Back;Lats;Biceps,bodyweight,,shoulder,Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,8
+P0172,Beginner,45,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,3
+P0173,Beginner,45,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,horizontal_pull;vertical_pull,3
+P0174,Beginner,60,arms,Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),hypertrophy,local_isolation,5
+P0175,Intermediate,90,arms,Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,local_isolation;carry_locomotion;explosive_plyometric,7
+P0176,Expert,60,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,4
+P0177,Expert,30,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),strength,horizontal_push;vertical_push,1
+P0178,Expert,30,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),hypertrophy,horizontal_push;vertical_push;local_isolation,1
+P0179,Beginner,60,arms,Biceps;Triceps,bodyweight,,knee,Knee (Колени),conditioning,local_isolation;carry_locomotion;explosive_plyometric,5
+P0180,Intermediate,45,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,3
+P0181,Intermediate,90,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),strength,horizontal_push;horizontal_pull;core_anti_movement,7
+P0182,Expert,45,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,hypertrophy,horizontal_push;vertical_push;local_isolation,2
+P0183,Beginner,30,chest,Chest,bodyweight,,knee,Knee (Колени),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,1
+P0184,Expert,120,posterior,Hamstrings;Glutes;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),mobility,hip_dominant;horizontal_pull;core_anti_movement;mobility_stretch,8
+P0185,Beginner,90,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,horizontal_push;vertical_push;local_isolation,7
+P0186,Beginner,120,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,hypertrophy,knee_dominant;lunge_unilateral;local_isolation,10
+P0187,Expert,45,shoulders,Shoulders,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,vertical_push;horizontal_push;carry_locomotion;explosive_plyometric,2
+P0188,Intermediate,30,quads,Quadriceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,1
+P0189,Expert,45,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),strength,horizontal_pull;vertical_pull,2
+P0190,Intermediate,45,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,3
+P0191,Expert,60,chest_back,Chest;Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,4
+P0192,Beginner,60,push_upper,Chest;Shoulders;Triceps,bodyweight,,spine,Spine (Позвоночник),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,5
+P0193,Intermediate,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,horizontal_push;vertical_pull;local_isolation,10
+P0194,Expert,30,back,Middle Back,bodyweight,,none,,hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0195,Intermediate,90,legs_3,Quadriceps;Hamstrings;Glutes,bodyweight,,none,,conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,7
+P0196,Expert,90,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,5
+P0197,Intermediate,120,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,strength,horizontal_push;horizontal_pull;core_anti_movement,10
+P0198,Intermediate,60,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),hypertrophy,horizontal_pull;vertical_pull;local_isolation,5
+P0199,Beginner,60,core,Abdominals;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),conditioning,core_anti_movement;rotation_spiral;core_flexion_ext;carry_locomotion;explosive_plyometric,5
+P0200,Intermediate,60,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,5
+P0201,Intermediate,45,core,Abdominals;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,strength,core_anti_movement;rotation_spiral;core_flexion_ext,3
+P0202,Expert,45,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,hypertrophy,vertical_push;horizontal_push;local_isolation,2
+P0203,Intermediate,60,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,5
+P0204,Beginner,90,core,Abdominals;Lower Back,bodyweight,,knee,Knee (Колени),mobility,core_anti_movement;rotation_spiral;core_flexion_ext;mobility_stretch,7
+P0205,Beginner,90,chest_back,Chest;Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),strength,horizontal_push;horizontal_pull;core_anti_movement,7
+P0206,Intermediate,30,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0207,Expert,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),conditioning,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion,4
+P0208,Beginner,45,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,3
+P0209,Beginner,30,back,Middle Back,bodyweight,,shoulder,Shoulder (Плечи),strength,horizontal_pull;vertical_pull,1
+P0210,Expert,60,arms,Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),hypertrophy,local_isolation,4
+P0211,Expert,90,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,vertical_push;horizontal_push;carry_locomotion;explosive_plyometric,5
+P0212,Beginner,120,push_upper,Chest;Shoulders;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,10
+P0213,Beginner,30,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,knee_dominant;lunge_unilateral,1
+P0214,Expert,45,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,2
+P0215,Expert,60,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,4
+P0216,Expert,30,shoulders,Shoulders,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,1
+P0217,Beginner,120,chest,Chest,bodyweight,,spine,Spine (Позвоночник),strength,horizontal_push;vertical_push,10
+P0218,Beginner,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_push;vertical_pull;local_isolation,10
+P0219,Intermediate,120,legs_3,Quadriceps;Hamstrings;Glutes,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,10
+P0220,Intermediate,30,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,1
+P0221,Expert,30,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,strength,horizontal_pull;vertical_pull,1
+P0222,Beginner,90,legs_4,Quadriceps;Hamstrings;Glutes;Calves,bodyweight,,knee,Knee (Колени),hypertrophy,knee_dominant;hip_dominant;lunge_unilateral;local_isolation,7
+P0223,Expert,120,arms,Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),conditioning,local_isolation;carry_locomotion;explosive_plyometric,8
+P0224,Intermediate,90,legs_4,Quadriceps;Hamstrings;Glutes;Calves,bodyweight,,shoulder,Shoulder (Плечи),mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,7
+P0225,Beginner,30,shoulders,Shoulders,bodyweight,,knee,Knee (Колени),strength,vertical_push;horizontal_push,1
+P0226,Intermediate,30,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,1
+P0227,Beginner,30,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,1
+P0228,Beginner,45,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,3
+P0229,Beginner,30,quads,Quadriceps,bodyweight,,spine,Spine (Позвоночник),strength,knee_dominant;lunge_unilateral,1
+P0230,Expert,90,arms,Biceps;Triceps,bodyweight,,knee,Knee (Колени),hypertrophy,local_isolation,5
+P0231,Expert,45,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,2
+P0232,Beginner,120,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,horizontal_pull;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,10
+P0233,Expert,60,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),strength,knee_dominant;lunge_unilateral,4
+P0234,Beginner,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_push;vertical_pull;local_isolation,10
+P0235,Expert,45,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,2
+P0236,Beginner,30,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,1
+P0237,Intermediate,45,chest_back,Chest;Middle Back,bodyweight,,knee,Knee (Колени),strength,horizontal_push;horizontal_pull;core_anti_movement,3
+P0238,Beginner,120,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,10
+P0239,Beginner,120,pull_upper,Middle Back;Lats;Biceps,bodyweight,,shoulder,Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,10
+P0240,Expert,30,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,1
+P0241,Expert,90,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),strength,horizontal_pull;vertical_pull,5
+P0242,Expert,45,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,2
+P0243,Beginner,90,legs_4,Quadriceps;Hamstrings;Glutes;Calves,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,7
+P0244,Beginner,60,legs_4,Quadriceps;Hamstrings;Glutes;Calves,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,5
+P0245,Beginner,60,pull_upper,Middle Back;Lats;Biceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,horizontal_pull;vertical_pull;local_isolation,5
+P0246,Intermediate,30,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_push;local_isolation,1
+P0247,Intermediate,30,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,1
+P0248,Intermediate,30,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,1
+P0249,Expert,90,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),strength,knee_dominant;lunge_unilateral,5
+P0250,Intermediate,120,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),hypertrophy,vertical_push;horizontal_push;local_isolation,10
+P0251,Beginner,90,legs_4,Quadriceps;Hamstrings;Glutes;Calves,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,7
+P0252,Expert,60,quads,Quadriceps,bodyweight,,knee,Knee (Колени),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,4
+P0253,Beginner,45,arms,Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,local_isolation,3
+P0254,Beginner,30,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,1
+P0255,Intermediate,90,core,Abdominals;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),conditioning,core_anti_movement;rotation_spiral;core_flexion_ext;carry_locomotion;explosive_plyometric,7
+P0256,Beginner,45,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,3
+P0257,Expert,120,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,knee_dominant;lunge_unilateral,8
+P0258,Expert,30,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),hypertrophy,horizontal_push;vertical_push;local_isolation,1
+P0259,Expert,90,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,5
+P0260,Intermediate,45,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),mobility,horizontal_pull;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,3
+P0261,Expert,45,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,strength,horizontal_push;vertical_push,2
+P0262,Beginner,90,chest_back,Chest;Middle Back,bodyweight,,knee,Knee (Колени),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,7
+P0263,Expert,45,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,2
+P0264,Intermediate,30,back,Middle Back,bodyweight,,knee,Knee (Колени),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,1
+P0265,Intermediate,90,quads,Quadriceps,bodyweight,,none,,strength,knee_dominant;lunge_unilateral,7
+P0266,Beginner,30,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,hypertrophy,vertical_push;horizontal_push;local_isolation,1
+P0267,Beginner,60,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,5
+P0268,Beginner,90,legs_3,Quadriceps;Hamstrings;Glutes,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,7
+P0269,Beginner,30,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),strength,knee_dominant;lunge_unilateral,1
+P0270,Beginner,30,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_push;local_isolation,1
+P0271,Expert,120,shoulders,Shoulders,bodyweight,,spine,Spine (Позвоночник),conditioning,vertical_push;horizontal_push;carry_locomotion;explosive_plyometric,8
+P0272,Beginner,30,quads,Quadriceps,bodyweight,,none,,mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,1
+P0273,Expert,45,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,knee_dominant;lunge_unilateral,2
+P0274,Beginner,60,arms,Biceps;Triceps,bodyweight,,shoulder,Shoulder (Плечи),hypertrophy,local_isolation,5
+P0275,Intermediate,120,chest,Chest,bodyweight,,none,,conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,10
+P0276,Expert,30,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,1
+P0277,Beginner,120,full_body,Chest;Middle Back;Quadriceps;Abdominals,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),strength,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement,10
+P0278,Expert,90,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,hypertrophy,horizontal_push;vertical_push;local_isolation,5
+P0279,Beginner,120,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,10
+P0280,Intermediate,45,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,3
+P0281,Beginner,30,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),strength,horizontal_push;vertical_push,1
+P0282,Expert,45,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),hypertrophy,vertical_push;horizontal_push;local_isolation,2
+P0283,Expert,90,posterior,Hamstrings;Glutes;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,hip_dominant;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,5
+P0284,Expert,45,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,2
+P0285,Beginner,90,chest_back,Chest;Middle Back,bodyweight,,spine,Spine (Позвоночник),strength,horizontal_push;horizontal_pull;core_anti_movement,7
+P0286,Beginner,45,back,Middle Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_pull;vertical_pull;local_isolation,3
+P0287,Beginner,120,quads,Quadriceps,bodyweight,,shoulder,Shoulder (Плечи),conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,10
+P0288,Intermediate,30,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,1
+P0289,Beginner,90,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),strength,horizontal_pull;vertical_pull;local_isolation,7
+P0290,Beginner,30,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,1
+P0291,Beginner,90,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,7
+P0292,Expert,30,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,1
+P0293,Beginner,60,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),strength,horizontal_push;vertical_push,5
+P0294,Expert,45,core,Abdominals;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,hypertrophy,core_anti_movement;rotation_spiral;core_flexion_ext;local_isolation,2
+P0295,Expert,90,posterior,Hamstrings;Glutes;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,hip_dominant;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,5
+P0296,Intermediate,60,legs_3,Quadriceps;Hamstrings;Glutes,bodyweight,,none,,mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,5
+P0297,Expert,120,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),strength,knee_dominant;lunge_unilateral,8
+P0298,Beginner,30,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0299,Intermediate,45,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,3
+P0300,Expert,60,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,4
+P0301,Intermediate,45,arms,Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,local_isolation,3
+P0302,Beginner,45,chest_back,Chest;Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,3
+P0303,Intermediate,45,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,conditioning,horizontal_pull;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,3
+P0304,Intermediate,45,back,Middle Back,bodyweight,,spine,Spine (Позвоночник),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,3
+P0305,Expert,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,strength,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement,4
+P0306,Beginner,120,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),hypertrophy,horizontal_pull;vertical_pull;local_isolation,10
+P0307,Expert,120,push_upper,Chest;Shoulders;Triceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_push;vertical_push;local_isolation;carry_locomotion;explosive_plyometric,8
+P0308,Expert,120,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,8
+P0309,Expert,90,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,horizontal_push;vertical_pull;local_isolation,5
+P0310,Intermediate,60,chest_back,Chest;Middle Back,bodyweight,,knee,Knee (Колени),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,5
+P0311,Intermediate,120,legs_4,Quadriceps;Hamstrings;Glutes;Calves,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,10
+P0312,Intermediate,120,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,10
+P0313,Beginner,45,posterior,Hamstrings;Glutes;Lower Back,bodyweight,,shoulder,Shoulder (Плечи),strength,hip_dominant;horizontal_pull;core_anti_movement,3
+P0314,Beginner,45,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),hypertrophy,horizontal_pull;vertical_pull;local_isolation,3
+P0315,Intermediate,60,push_upper,Chest;Shoulders;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,horizontal_push;vertical_push;local_isolation;carry_locomotion;explosive_plyometric,5
+P0316,Expert,30,shoulders,Shoulders,bodyweight,,knee,Knee (Колени),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,1
+P0317,Intermediate,60,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,horizontal_push;vertical_push,5
+P0318,Intermediate,45,core,Abdominals;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),hypertrophy,core_anti_movement;rotation_spiral;core_flexion_ext;local_isolation,3
+P0319,Beginner,45,arms,Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,local_isolation;carry_locomotion;explosive_plyometric,3
+P0320,Intermediate,90,quads,Quadriceps,bodyweight,,spine,Spine (Позвоночник),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,7
+P0321,Intermediate,60,chest_back,Chest;Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,horizontal_push;horizontal_pull;core_anti_movement,5
+P0322,Expert,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,bodyweight,,shoulder,Shoulder (Плечи),hypertrophy,horizontal_push;vertical_pull;local_isolation,8
+P0323,Expert,120,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,8
+P0324,Intermediate,90,chest_back,Chest;Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,7
+P0325,Intermediate,45,pull_upper,Middle Back;Lats;Biceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,horizontal_pull;vertical_pull;local_isolation,3
+P0326,Expert,60,arms,Biceps;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),hypertrophy,local_isolation,4
+P0327,Expert,45,core,Abdominals;Lower Back,bodyweight,,knee,Knee (Колени),conditioning,core_anti_movement;rotation_spiral;core_flexion_ext;carry_locomotion;explosive_plyometric,2
+P0328,Beginner,30,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,1
+P0329,Beginner,45,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,knee_dominant;lunge_unilateral,3
+P0330,Expert,90,push_upper,Chest;Shoulders;Triceps,bodyweight,,shoulder,Shoulder (Плечи),hypertrophy,horizontal_push;vertical_push;local_isolation,5
+P0331,Beginner,45,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,3
+P0332,Beginner,120,arms,Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,mobility,local_isolation;mobility_stretch;core_anti_movement,10
+P0333,Beginner,45,shoulders,Shoulders,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,vertical_push;horizontal_push,3
+P0334,Beginner,90,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,hypertrophy,horizontal_pull;vertical_pull;local_isolation,7
+P0335,Intermediate,45,push_upper,Chest;Shoulders;Triceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_push;vertical_push;local_isolation;carry_locomotion;explosive_plyometric,3
+P0336,Beginner,120,posterior,Hamstrings;Glutes;Lower Back,bodyweight,,shoulder,Shoulder (Плечи),mobility,hip_dominant;horizontal_pull;core_anti_movement;mobility_stretch,10
+P0337,Expert,90,pull_upper,Middle Back;Lats;Biceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,horizontal_pull;vertical_pull;local_isolation,5
+P0338,Beginner,45,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_pull;vertical_pull;local_isolation,3
+P0339,Beginner,45,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,3
+P0340,Beginner,120,full_body,Chest;Middle Back;Quadriceps;Abdominals,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),mobility,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,10
+P0341,Beginner,60,legs_4,Quadriceps;Hamstrings;Glutes;Calves,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,strength,knee_dominant;hip_dominant;lunge_unilateral,5
+P0342,Beginner,30,back,Middle Back,bodyweight,,spine,Spine (Позвоночник),hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0343,Intermediate,60,chest_back,Chest;Middle Back,bodyweight,,shoulder,Shoulder (Плечи),conditioning,horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,5
+P0344,Expert,90,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,5
+P0345,Expert,30,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,knee_dominant;lunge_unilateral,1
+P0346,Beginner,45,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),hypertrophy,horizontal_pull;vertical_pull;local_isolation,3
+P0347,Expert,120,core,Abdominals;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),conditioning,core_anti_movement;rotation_spiral;core_flexion_ext;carry_locomotion;explosive_plyometric,8
+P0348,Expert,90,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),mobility,horizontal_push;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,5
+P0349,Beginner,30,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,horizontal_pull;vertical_pull,1
+P0350,Expert,30,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,1
+P0351,Expert,90,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,5
+P0352,Expert,45,core,Abdominals;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,core_anti_movement;rotation_spiral;core_flexion_ext;mobility_stretch,2
+P0353,Intermediate,90,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,knee_dominant;lunge_unilateral,7
+P0354,Expert,60,posterior,Hamstrings;Glutes;Lower Back,bodyweight,,spine,Spine (Позвоночник),hypertrophy,hip_dominant;horizontal_pull;core_anti_movement;local_isolation,4
+P0355,Intermediate,120,legs_3,Quadriceps;Hamstrings;Glutes,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,10
+P0356,Beginner,30,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,1
+P0357,Intermediate,120,pull_upper,Middle Back;Lats;Biceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,horizontal_pull;vertical_pull;local_isolation,10
+P0358,Beginner,60,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,5
+P0359,Expert,120,shoulders,Shoulders,bodyweight,,shoulder,Shoulder (Плечи),conditioning,vertical_push;horizontal_push;carry_locomotion;explosive_plyometric,8
+P0360,Intermediate,45,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,3
+P0361,Beginner,45,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),strength,horizontal_push;vertical_push;local_isolation,3
+P0362,Expert,120,full_body,Chest;Middle Back;Quadriceps;Abdominals,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,hypertrophy,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;local_isolation,8
+P0363,Expert,120,legs_4,Quadriceps;Hamstrings;Glutes;Calves,bodyweight,,spine,Spine (Позвоночник),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,8
+P0364,Intermediate,120,core,Abdominals;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,mobility,core_anti_movement;rotation_spiral;core_flexion_ext;mobility_stretch,10
+P0365,Expert,90,quads,Quadriceps,bodyweight,,knee,Knee (Колени),strength,knee_dominant;lunge_unilateral,5
+P0366,Beginner,90,core,Abdominals;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),hypertrophy,core_anti_movement;rotation_spiral;core_flexion_ext;local_isolation,7
+P0367,Intermediate,30,shoulders,Shoulders,bodyweight,,none,,conditioning,vertical_push;horizontal_push;carry_locomotion;explosive_plyometric,1
+P0368,Expert,30,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,1
+P0369,Beginner,30,quads,Quadriceps,bodyweight,,shoulder,Shoulder (Плечи),strength,knee_dominant;lunge_unilateral,1
+P0370,Intermediate,90,posterior,Hamstrings;Glutes;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,hip_dominant;horizontal_pull;core_anti_movement;local_isolation,7
+P0371,Expert,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,8
+P0372,Intermediate,30,back,Middle Back,bodyweight,,shoulder,Shoulder (Плечи),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,1
+P0373,Intermediate,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),strength,horizontal_push;vertical_pull;local_isolation,10
+P0374,Intermediate,90,core,Abdominals;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,hypertrophy,core_anti_movement;rotation_spiral;core_flexion_ext;local_isolation,7
+P0375,Beginner,90,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),conditioning,horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,7
+P0376,Beginner,120,posterior,Hamstrings;Glutes;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,hip_dominant;horizontal_pull;core_anti_movement;mobility_stretch,10
+P0377,Intermediate,45,legs_3,Quadriceps;Hamstrings;Glutes,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,knee_dominant;hip_dominant;lunge_unilateral,3
+P0378,Intermediate,30,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,hypertrophy,knee_dominant;lunge_unilateral;local_isolation,1
+P0379,Beginner,90,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,7
+P0380,Beginner,60,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,5
+P0381,Beginner,90,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,horizontal_push;vertical_pull;local_isolation,7
+P0382,Expert,90,full_body,Chest;Middle Back;Quadriceps;Abdominals,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),hypertrophy,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;local_isolation,5
+P0383,Intermediate,90,shoulders,Shoulders,bodyweight,,shoulder,Shoulder (Плечи),conditioning,vertical_push;horizontal_push;carry_locomotion;explosive_plyometric,7
+P0384,Intermediate,90,push_upper,Chest;Shoulders;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,7
+P0385,Beginner,60,pull_upper,Middle Back;Lats;Biceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),strength,horizontal_pull;vertical_pull;local_isolation,5
+P0386,Intermediate,30,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0387,Beginner,30,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,1
+P0388,Expert,30,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,1
+P0389,Intermediate,120,pull_upper,Middle Back;Lats;Biceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),strength,horizontal_pull;vertical_pull;local_isolation,10
+P0390,Beginner,60,chest,Chest,bodyweight,,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_push;local_isolation,5
+P0391,Beginner,45,legs_3,Quadriceps;Hamstrings;Glutes,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,3
+P0392,Beginner,30,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,1
+P0393,Expert,30,back,Middle Back,bodyweight,,shoulder,Shoulder (Плечи),strength,horizontal_pull;vertical_pull,1
+P0394,Intermediate,120,quads,Quadriceps,bodyweight,,knee,Knee (Колени),hypertrophy,knee_dominant;lunge_unilateral;local_isolation,10
+P0395,Beginner,45,legs_3,Quadriceps;Hamstrings;Glutes,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,3
+P0396,Beginner,30,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,1
+P0397,Beginner,30,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,horizontal_push;vertical_push,1
+P0398,Expert,120,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),hypertrophy,horizontal_pull;vertical_pull;local_isolation,8
+P0399,Expert,90,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),conditioning,horizontal_pull;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,5
+P0400,Beginner,120,push_upper,Chest;Shoulders;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,10
+P0401,Expert,45,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),strength,knee_dominant;lunge_unilateral,2
+P0402,Expert,60,back,Middle Back,bodyweight,,spine,Spine (Позвоночник),hypertrophy,horizontal_pull;vertical_pull;local_isolation,4
+P0403,Beginner,45,posterior,Hamstrings;Glutes;Lower Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,hip_dominant;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,3
+P0404,Intermediate,45,pull_upper,Middle Back;Lats;Biceps,bodyweight,,knee,Knee (Колени),mobility,horizontal_pull;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,3
+P0405,Expert,60,push_upper,Chest;Shoulders;Triceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,horizontal_push;vertical_push;local_isolation,4
+P0406,Intermediate,90,legs_4,Quadriceps;Hamstrings;Glutes;Calves,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,hypertrophy,knee_dominant;hip_dominant;lunge_unilateral;local_isolation,7
+P0407,Beginner,90,quads,Quadriceps,bodyweight,,none,,conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,7
+P0408,Intermediate,60,back,Middle Back,bodyweight,,none,,mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,5
+P0409,Intermediate,45,arms,Biceps;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,local_isolation,3
+P0410,Intermediate,90,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_push;local_isolation,7
+P0411,Beginner,60,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,5
+P0412,Intermediate,120,back,Middle Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,10
+P0413,Beginner,60,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,horizontal_pull;vertical_pull,5
+P0414,Expert,30,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,hypertrophy,vertical_push;horizontal_push;local_isolation,1
+P0415,Expert,45,chest_back,Chest;Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,2
+P0416,Intermediate,30,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,1
+P0417,Beginner,30,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,strength,vertical_push;horizontal_push,1
+P0418,Beginner,120,core,Abdominals;Lower Back,bodyweight,,knee,Knee (Колени),hypertrophy,core_anti_movement;rotation_spiral;core_flexion_ext;local_isolation,10
+P0419,Expert,90,legs_4,Quadriceps;Hamstrings;Glutes;Calves,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,5
+P0420,Expert,90,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,5
+P0421,Expert,90,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,strength,horizontal_pull;vertical_pull,5
+P0422,Expert,30,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),hypertrophy,vertical_push;horizontal_push;local_isolation,1
+P0423,Expert,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,8
+P0424,Intermediate,30,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,1
+P0425,Intermediate,90,chest_back,Chest;Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,horizontal_push;horizontal_pull;core_anti_movement,7
+P0426,Expert,120,core,Abdominals;Lower Back,bodyweight,,knee,Knee (Колени),hypertrophy,core_anti_movement;rotation_spiral;core_flexion_ext;local_isolation,8
+P0427,Beginner,30,shoulders,Shoulders,bodyweight,,shoulder,Shoulder (Плечи),conditioning,vertical_push;horizontal_push;carry_locomotion;explosive_plyometric,1
+P0428,Expert,60,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,4
+P0429,Beginner,120,full_body,Chest;Middle Back;Quadriceps;Abdominals,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,strength,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement,10
+P0430,Expert,45,chest_back,Chest;Middle Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,2
+P0431,Expert,30,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,1
+P0432,Beginner,120,legs_3,Quadriceps;Hamstrings;Glutes,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,10
+P0433,Expert,90,pull_upper,Middle Back;Lats;Biceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,horizontal_pull;vertical_pull;local_isolation,5
+P0434,Beginner,90,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),hypertrophy,horizontal_pull;vertical_pull;local_isolation,7
+P0435,Expert,120,legs_3,Quadriceps;Hamstrings;Glutes,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,8
+P0436,Intermediate,45,core,Abdominals;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),mobility,core_anti_movement;rotation_spiral;core_flexion_ext;mobility_stretch,3
+P0437,Expert,30,quads,Quadriceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,knee_dominant;lunge_unilateral,1
+P0438,Beginner,45,chest_back,Chest;Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,3
+P0439,Intermediate,90,full_body,Chest;Middle Back;Quadriceps;Abdominals,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion,7
+P0440,Intermediate,30,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,1
+P0441,Expert,90,legs_4,Quadriceps;Hamstrings;Glutes;Calves,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,knee_dominant;hip_dominant;lunge_unilateral,5
+P0442,Beginner,30,back,Middle Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0443,Expert,30,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,1
+P0444,Beginner,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,bodyweight,,spine,Spine (Позвоночник),mobility,horizontal_push;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,10
+P0445,Expert,30,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,horizontal_push;vertical_push,1
+P0446,Expert,90,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,hypertrophy,horizontal_push;vertical_pull;local_isolation,5
+P0447,Intermediate,120,chest_back,Chest;Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,10
+P0448,Intermediate,60,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,5
+P0449,Intermediate,90,full_body,Chest;Middle Back;Quadriceps;Abdominals,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement,7
+P0450,Beginner,45,push_upper,Chest;Shoulders;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,hypertrophy,horizontal_push;vertical_push;local_isolation,3
+P0451,Expert,45,core,Abdominals;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,core_anti_movement;rotation_spiral;core_flexion_ext;carry_locomotion;explosive_plyometric,2
+P0452,Intermediate,120,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,10
+P0453,Expert,90,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,strength,knee_dominant;lunge_unilateral,5
+P0454,Intermediate,30,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),hypertrophy,vertical_push;horizontal_push;local_isolation,1
+P0455,Expert,120,back,Middle Back,bodyweight,,spine,Spine (Позвоночник),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,8
+P0456,Beginner,90,pull_upper,Middle Back;Lats;Biceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,mobility,horizontal_pull;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,7
+P0457,Intermediate,30,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,horizontal_pull;vertical_pull,1
+P0458,Beginner,120,shoulders,Shoulders,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,hypertrophy,vertical_push;horizontal_push;local_isolation,10
+P0459,Expert,120,core,Abdominals;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,conditioning,core_anti_movement;rotation_spiral;core_flexion_ext;carry_locomotion;explosive_plyometric,8
+P0460,Beginner,45,legs_3,Quadriceps;Hamstrings;Glutes,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,3
+P0461,Beginner,90,legs_4,Quadriceps;Hamstrings;Glutes;Calves,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,knee_dominant;hip_dominant;lunge_unilateral,7
+P0462,Beginner,45,shoulders,Shoulders,bodyweight,,knee,Knee (Колени),hypertrophy,vertical_push;horizontal_push;local_isolation,3
+P0463,Intermediate,45,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,3
+P0464,Expert,90,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,5
+P0465,Beginner,45,arms,Biceps;Triceps,bodyweight,,knee,Knee (Колени),strength,local_isolation,3
+P0466,Expert,90,chest,Chest,bodyweight,,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_push;local_isolation,5
+P0467,Intermediate,45,legs_3,Quadriceps;Hamstrings;Glutes,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,3
+P0468,Intermediate,120,legs_3,Quadriceps;Hamstrings;Glutes,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,10
+P0469,Intermediate,60,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,horizontal_push;vertical_push;local_isolation,5
+P0470,Expert,30,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0471,Intermediate,30,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,1
+P0472,Expert,120,full_body,Chest;Middle Back;Quadriceps;Abdominals,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,8
+P0473,Beginner,45,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),strength,horizontal_push;vertical_push,3
+P0474,Beginner,45,chest,Chest,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_push;vertical_push;local_isolation,3
+P0475,Intermediate,30,chest,Chest,bodyweight,,knee,Knee (Колени),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,1
+P0476,Expert,90,core,Abdominals;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,mobility,core_anti_movement;rotation_spiral;core_flexion_ext;mobility_stretch,5
+P0477,Intermediate,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,bodyweight,,knee,Knee (Колени),strength,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement,5
+P0478,Expert,45,chest_back,Chest;Middle Back,bodyweight,,knee,Knee (Колени),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,2
+P0479,Intermediate,30,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,1
+P0480,Beginner,90,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,7
+P0481,Expert,60,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),strength,vertical_push;horizontal_push,4
+P0482,Beginner,90,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_push;vertical_pull;local_isolation,7
+P0483,Beginner,90,full_body,Chest;Middle Back;Quadriceps;Abdominals,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),conditioning,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion,7
+P0484,Intermediate,120,pull_upper,Middle Back;Lats;Biceps,bodyweight,,none,,mobility,horizontal_pull;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,10
+P0485,Beginner,120,arms,Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),strength,local_isolation,10
+P0486,Intermediate,120,posterior,Hamstrings;Glutes;Lower Back,bodyweight,,spine,Spine (Позвоночник),hypertrophy,hip_dominant;horizontal_pull;core_anti_movement;local_isolation,10
+P0487,Expert,45,quads,Quadriceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,2
+P0488,Expert,60,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,4
+P0489,Intermediate,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,horizontal_push;vertical_pull;local_isolation,10
+P0490,Expert,45,back,Middle Back,bodyweight,,none,,hypertrophy,horizontal_pull;vertical_pull;local_isolation,2
+P0491,Intermediate,90,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,7
+P0492,Expert,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,bodyweight,,spine,Spine (Позвоночник),mobility,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,4
+P0493,Beginner,30,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,horizontal_pull;vertical_pull,1
+P0494,Intermediate,30,shoulders,Shoulders,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,vertical_push;horizontal_push;local_isolation,1
+P0495,Intermediate,90,back,Middle Back,bodyweight,,knee,Knee (Колени),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,7
+P0496,Intermediate,30,chest,Chest,bodyweight,,none,,mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,1
+P0497,Beginner,60,back,Middle Back,bodyweight,,knee,Knee (Колени),strength,horizontal_pull;vertical_pull,5
+P0498,Intermediate,120,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_push;local_isolation,10
+P0499,Beginner,45,pull_upper,Middle Back;Lats;Biceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,3
+P0500,Expert,60,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,4
+P0501,Intermediate,90,full_body,Chest;Middle Back;Quadriceps;Abdominals,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,strength,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement,7
+P0502,Expert,30,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),hypertrophy,horizontal_pull;vertical_pull;local_isolation,1
+P0503,Expert,90,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,5
+P0504,Intermediate,120,shoulders,Shoulders,bodyweight,,none,,mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,10
+P0505,Expert,120,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,vertical_push;horizontal_push,8
+P0506,Intermediate,45,chest_back,Chest;Middle Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,3
+P0507,Beginner,120,legs_4,Quadriceps;Hamstrings;Glutes;Calves,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,10
+P0508,Expert,90,legs_3,Quadriceps;Hamstrings;Glutes,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,5
+P0509,Expert,60,pull_upper,Middle Back;Lats;Biceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,horizontal_pull;vertical_pull;local_isolation,4
+P0510,Expert,120,full_body,Chest;Middle Back;Quadriceps;Abdominals,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;local_isolation,8
+P0511,Intermediate,30,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,1
+P0512,Expert,30,shoulders,Shoulders,bodyweight,,shoulder,Shoulder (Плечи),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,1
+P0513,Expert,45,core,Abdominals;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),strength,core_anti_movement;rotation_spiral;core_flexion_ext,2
+P0514,Intermediate,120,push_upper,Chest;Shoulders;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),hypertrophy,horizontal_push;vertical_push;local_isolation,10
+P0515,Intermediate,45,posterior,Hamstrings;Glutes;Lower Back,bodyweight,,knee,Knee (Колени),conditioning,hip_dominant;horizontal_pull;core_anti_movement;carry_locomotion;explosive_plyometric,3
+P0516,Beginner,60,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),mobility,horizontal_push;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,5
+P0517,Intermediate,120,push_upper,Chest;Shoulders;Triceps,bodyweight,,spine,Spine (Позвоночник),strength,horizontal_push;vertical_push;local_isolation,10
+P0518,Expert,45,core,Abdominals;Lower Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,core_anti_movement;rotation_spiral;core_flexion_ext;local_isolation,2
+P0519,Intermediate,45,pull_upper,Middle Back;Lats;Biceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,3
+P0520,Intermediate,90,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,7
+P0521,Intermediate,120,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,horizontal_push;vertical_push,10
+P0522,Expert,45,quads,Quadriceps,bodyweight,,none,,hypertrophy,knee_dominant;lunge_unilateral;local_isolation,2
+P0523,Beginner,60,core,Abdominals;Lower Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,core_anti_movement;rotation_spiral;core_flexion_ext;carry_locomotion;explosive_plyometric,5
+P0524,Intermediate,30,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,1
+P0525,Expert,30,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),strength,vertical_push;horizontal_push,1
+P0526,Intermediate,45,arms,Biceps;Triceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,local_isolation,3
+P0527,Beginner,45,back,Middle Back,bodyweight,,none,,conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,3
+P0528,Expert,120,push_upper,Chest;Shoulders;Triceps,bodyweight,,none,,mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,8
+P0529,Expert,45,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,strength,horizontal_pull;vertical_pull,2
+P0530,Intermediate,120,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),hypertrophy,horizontal_pull;vertical_pull;local_isolation,10
+P0531,Beginner,60,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_push;vertical_push;local_isolation;carry_locomotion;explosive_plyometric,5
+P0532,Intermediate,120,core,Abdominals;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,core_anti_movement;rotation_spiral;core_flexion_ext;mobility_stretch,10
+P0533,Intermediate,60,back,Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,horizontal_pull;vertical_pull,5
+P0534,Intermediate,120,arms,Biceps;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,local_isolation,10
+P0535,Beginner,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,bodyweight,,none,,conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,10
+P0536,Intermediate,120,legs_3,Quadriceps;Hamstrings;Glutes,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,10
+P0537,Expert,30,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),strength,horizontal_pull;vertical_pull,1
+P0538,Expert,60,pull_upper,Middle Back;Lats;Biceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_pull;vertical_pull;local_isolation,4
+P0539,Beginner,30,chest,Chest,bodyweight,,spine,Spine (Позвоночник),conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,1
+P0540,Expert,60,chest_back,Chest;Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,4
+P0541,Expert,30,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),strength,horizontal_pull;vertical_pull,1
+P0542,Beginner,30,chest,Chest,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),hypertrophy,horizontal_push;vertical_push;local_isolation,1
+P0543,Beginner,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),conditioning,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion,5
+P0544,Beginner,120,core,Abdominals;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,mobility,core_anti_movement;rotation_spiral;core_flexion_ext;mobility_stretch,10
+P0545,Intermediate,60,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,horizontal_pull;vertical_pull,5
+P0546,Intermediate,45,legs_3,Quadriceps;Hamstrings;Glutes,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,knee_dominant;hip_dominant;lunge_unilateral;local_isolation,3
+P0547,Intermediate,30,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,1
+P0548,Intermediate,60,shoulders,Shoulders,bodyweight,,knee,Knee (Колени),mobility,vertical_push;horizontal_push;mobility_stretch;core_anti_movement,5
+P0549,Intermediate,30,quads,Quadriceps,bodyweight,,knee,Knee (Колени),strength,knee_dominant;lunge_unilateral,1
+P0550,Intermediate,60,chest_back,Chest;Middle Back,bodyweight,,spine,Spine (Позвоночник),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,5
+P0551,Intermediate,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,bodyweight,,none,,conditioning,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion,5
+P0552,Expert,120,legs_3,Quadriceps;Hamstrings;Glutes,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,mobility,knee_dominant;hip_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,8
+P0553,Beginner,120,legs_4,Quadriceps;Hamstrings;Glutes;Calves,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,knee_dominant;hip_dominant;lunge_unilateral,10
+P0554,Beginner,90,full_body,Chest;Middle Back;Quadriceps;Abdominals,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;local_isolation,7
+P0555,Intermediate,60,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,5
+P0556,Beginner,30,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,1
+P0557,Expert,120,shoulders,Shoulders,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),strength,vertical_push;horizontal_push,8
+P0558,Beginner,45,chest_back,Chest;Middle Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),hypertrophy,horizontal_push;horizontal_pull;core_anti_movement;local_isolation,3
+P0559,Intermediate,45,pull_upper,Middle Back;Lats;Biceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,conditioning,horizontal_pull;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,3
+P0560,Expert,90,full_body,Chest;Middle Back;Quadriceps;Abdominals,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;mobility_stretch,5
+P0561,Beginner,120,posterior,Hamstrings;Glutes;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),strength,hip_dominant;horizontal_pull;core_anti_movement,10
+P0562,Beginner,90,back,Middle Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,spine,Spine (Позвоночник),hypertrophy,horizontal_pull;vertical_pull;local_isolation,7
+P0563,Expert,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion,4
+P0564,Intermediate,120,posterior,Hamstrings;Glutes;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),mobility,hip_dominant;horizontal_pull;core_anti_movement;mobility_stretch,10
+P0565,Beginner,120,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),strength,horizontal_pull;vertical_pull,10
+P0566,Beginner,120,back,Middle Back,bodyweight,,spine,Spine (Позвоночник),hypertrophy,horizontal_pull;vertical_pull;local_isolation,10
+P0567,Intermediate,90,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),conditioning,horizontal_pull;vertical_pull;carry_locomotion;explosive_plyometric,7
+P0568,Intermediate,60,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),mobility,horizontal_push;vertical_pull;local_isolation;mobility_stretch;core_anti_movement,5
+P0569,Beginner,120,arms,Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,knee,Knee (Колени),strength,local_isolation,10
+P0570,Intermediate,30,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),hypertrophy,horizontal_push;vertical_push;local_isolation,1
+P0571,Expert,120,quads,Quadriceps,bodyweight,,none,,conditioning,knee_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,8
+P0572,Beginner,90,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,7
+P0573,Intermediate,30,shoulders,Shoulders,bodyweight,,spine,Spine (Позвоночник),strength,vertical_push;horizontal_push,1
+P0574,Intermediate,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),hypertrophy,horizontal_push;vertical_pull;local_isolation,10
+P0575,Intermediate,90,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),conditioning,vertical_push;horizontal_push;carry_locomotion;explosive_plyometric,7
+P0576,Beginner,90,push_upper,Chest;Shoulders;Triceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,horizontal_push;vertical_push;local_isolation;mobility_stretch;core_anti_movement,7
+P0577,Expert,120,posterior,Hamstrings;Glutes;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,shoulder,Shoulder (Плечи),strength,hip_dominant;horizontal_pull;core_anti_movement,8
+P0578,Beginner,120,legs_3,Quadriceps;Hamstrings;Glutes,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),hypertrophy,knee_dominant;hip_dominant;lunge_unilateral;local_isolation,10
+P0579,Beginner,60,full_body,Chest;Middle Back;Quadriceps;Abdominals,bodyweight,,none,,conditioning,knee_dominant;horizontal_push;horizontal_pull;core_anti_movement;carry_locomotion,5
+P0580,Expert,60,core,Abdominals;Lower Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,core_anti_movement;rotation_spiral;core_flexion_ext;mobility_stretch,4
+P0581,Expert,45,core,Abdominals;Lower Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),strength,core_anti_movement;rotation_spiral;core_flexion_ext,2
+P0582,Beginner,90,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_push;vertical_push;local_isolation,7
+P0583,Intermediate,120,core,Abdominals;Lower Back,home,Dumbbell;Bands;Kettlebells;Exercise Ball,knee,Knee (Колени),conditioning,core_anti_movement;rotation_spiral;core_flexion_ext;carry_locomotion;explosive_plyometric,10
+P0584,Beginner,90,quads,Quadriceps,home,Dumbbell;Bands;Kettlebells;Exercise Ball,none,,mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,7
+P0585,Beginner,60,legs_3,Quadriceps;Hamstrings;Glutes,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,knee_dominant;hip_dominant;lunge_unilateral,5
+P0586,Expert,60,shoulders,Shoulders,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,vertical_push;horizontal_push;local_isolation,4
+P0587,Beginner,120,upper_full,Chest;Shoulders;Middle Back;Biceps;Triceps,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),conditioning,horizontal_push;vertical_pull;local_isolation;carry_locomotion;explosive_plyometric,10
+P0588,Intermediate,120,chest,Chest,bodyweight,,spine,Spine (Позвоночник),mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,10
+P0589,Expert,120,posterior,Hamstrings;Glutes;Lower Back,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,shoulder,Shoulder (Плечи),strength,hip_dominant;horizontal_pull;core_anti_movement,8
+P0590,Expert,90,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee_shoulder,Knee (Колени);Shoulder (Плечи),hypertrophy,horizontal_pull;vertical_pull;local_isolation,5
+P0591,Intermediate,120,shoulders,Shoulders,mixed,Dumbbell;Barbell;Kettlebells;Medicine Ball,none,,conditioning,vertical_push;horizontal_push;carry_locomotion;explosive_plyometric,10
+P0592,Intermediate,30,quads,Quadriceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),mobility,knee_dominant;lunge_unilateral;mobility_stretch;core_anti_movement,1
+P0593,Expert,120,pull_upper,Middle Back;Lats;Biceps,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,spine,Spine (Позвоночник),strength,horizontal_pull;vertical_pull;local_isolation,8
+P0594,Expert,90,back,Middle Back,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,knee,Knee (Колени),hypertrophy,horizontal_pull;vertical_pull;local_isolation,5
+P0595,Intermediate,90,legs_4,Quadriceps;Hamstrings;Glutes;Calves,home,Dumbbell;Bands;Kettlebells;Exercise Ball,spine,Spine (Позвоночник),conditioning,knee_dominant;hip_dominant;lunge_unilateral;carry_locomotion;explosive_plyometric,7
+P0596,Intermediate,60,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,shoulder,Shoulder (Плечи),mobility,horizontal_push;vertical_push;mobility_stretch;core_anti_movement,5
+P0597,Expert,45,quads,Quadriceps,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),strength,knee_dominant;lunge_unilateral,2
+P0598,Beginner,60,legs_4,Quadriceps;Hamstrings;Glutes;Calves,bodyweight,,knee,Knee (Колени),hypertrophy,knee_dominant;hip_dominant;lunge_unilateral;local_isolation,5
+P0599,Intermediate,45,chest,Chest,gym,Barbell;Dumbbell;Cable;Machine;E-Z Curl Bar,none,,conditioning,horizontal_push;vertical_push;carry_locomotion;explosive_plyometric,3
+P0600,Expert,30,back,Middle Back,bodyweight,,knee_shoulder,Knee (Колени);Shoulder (Плечи),mobility,horizontal_pull;vertical_pull;mobility_stretch;core_anti_movement,1

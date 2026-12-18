@@ -1,0 +1,3 @@
+﻿level,model,dev_macro_f1,macro_f1,micro_f1,weighted_f1,example_f1,jaccard_samples,subset_accuracy,hamming_loss,macro_map,lrap,latency_batch_ms,latency_single_ms,artifact_mb,n_empty_predictions,avg_predicted_labels
+3,DeepSeek Zero-shot,,0.9041575606413012,0.9122006841505131,0.907941748842281,0.9217460317460318,0.8955555555555554,0.81,0.018333333333333333,,,,,,0,1.42
+3,DeepSeek Few-shot,,0.8959801368087534,0.9138920780711826,0.9098500256756998,0.921968253968254,0.898611111111111,0.82,0.017857142857142856,,,,,,0,1.4

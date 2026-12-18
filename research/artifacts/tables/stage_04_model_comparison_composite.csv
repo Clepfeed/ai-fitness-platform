@@ -1,0 +1,21 @@
+﻿level,model,label,macro_f1,micro_f1,latency_single_ms,autonomy,composite
+1,TF-IDF + LogReg | Enriched (Text-only),L1 · LogReg · Enriched T-only,0.8726760238341393,0.8745910577971646,4.4619520000014745,1.0,0.8310464908847576
+1,TF-IDF + LogReg | Raw (Text-only),L1 · LogReg · Raw T-only,0.8429102575666679,0.8584371460928653,4.205697666663279,1.0,0.8169290242867041
+1,TF-IDF + LogReg | Raw (Text+Meta),L1 · LogReg · Raw T+Meta,0.8196080747188147,0.8322147651006712,6.562448333327969,1.0,0.7728974853457481
+1,TF-IDF + LogReg | Enriched (Text+Meta),L1 · LogReg · Enriched T+Meta,0.8205579877536852,0.8268156424581006,6.776817999998457,1.0,0.7711529690191643
+1,TF-IDF + LightGBM | Enriched (Text+Meta),L1 · LightGBM · Enriched T+Meta,0.858461932257882,0.86368843069874,23.265506000000943,1.0,0.7052606665588558
+1,TF-IDF + ClassifierChain | Enriched (Text+Meta),L1 · ClassifierChain · Enriched T+Meta,0.8025204537850336,0.8156424581005587,17.37520833333595,1.0,0.6911004793622798
+2A,Frozen bge-small-en-v1.5 + MLP | Enriched (Text+Meta),L2A · bge-small + MLP · Enriched T+Meta,0.8428609935687462,0.8591065292096219,38.694640999995805,1.0,0.6673250183082837
+2A,Frozen bge-small-en-v1.5 + MLP | Enriched (Text-only),L2A · bge-small + MLP · Enriched T-only,0.8282050140252986,0.8393063583815029,33.05358666666507,1.0,0.6666036141966899
+2A,Frozen bge-small-en-v1.5 + LogReg | Enriched (Text-only),L2A · bge-small + LogReg · Enriched T-only,0.7997191439193869,0.8081896551724138,34.40309999999954,1.0,0.647394336693163
+2A,Frozen bge-small-en-v1.5 + LogReg | Enriched (Text+Meta),L2A · bge-small + LogReg · Enriched T+Meta,0.8033217404173563,0.8132596685082873,41.699160000001335,1.0,0.6400210663691468
+2B,BERT-small | Enriched (Text-only),L2B · BERT-small · Enriched T-only,0.6229563000880124,0.6471226927252985,31.58721100000548,1.0,0.5459113417661814
+3,DeepSeek Zero-shot (LLM),L3 · DeepSeek Zero-shot (LLM),0.9041575606413012,0.9122006841505133,2971.8,0.0,0.5435006400805349
+2B,BERT-small | Enriched (Text+Meta) → ONNX,L2B · BERT-small · Enriched T+Meta → ONNX,0.6501103422665403,0.6588735387885228,48.010965666665776,1.0,0.5417805660074984
+3,DeepSeek Few-shot (LLM),L3 · DeepSeek Few-shot (LLM),0.8959801368087534,0.9138920780711826,2971.8,0.0,0.5385941857810063
+2B-colab,Colab T4: DistilBERT | Enriched (Text-only),L2B-colab · DistilBERT · Enriched T-only,0.8117168952830058,0.8120133481646273,,,
+2B-colab,Colab T4: DistilBERT | Enriched (Text+Meta),L2B-colab · DistilBERT · Enriched T+Meta,0.8040792587858412,0.8149829738933031,,,
+2B-colab,Colab T4: distilroberta-base | Enriched (Text+Meta),L2B-colab · DistilRoBERTa · Enriched T+Meta,0.7788878255156694,0.7932960893854749,,,
+2B-colab,Colab T4: distilroberta-base | Enriched (Text-only),L2B-colab · DistilRoBERTa · Enriched T-only,0.7465074216887331,0.78300803673938,,,
+2B-colab,Colab T4: BERT-small | Enriched (Text+Meta),L2B-colab · BERT-small · Enriched T+Meta,0.7007443052899168,0.7093821510297483,,,
+2B-colab,Colab T4: BERT-small | Enriched (Text-only),L2B-colab · BERT-small · Enriched T-only,0.6712001021590294,0.6913294797687861,,,

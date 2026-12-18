@@ -1,0 +1,13 @@
+﻿row_idx,Title,true,pred,n_errors,comment
+1256,HM Hi-Low,hip_dominant,"carry_locomotion, mobility_stretch",3,"лишние: carry_locomotion, mobility_stretch; пропущены: hip_dominant"
+2399,FYR2 Reverse Burpee to Regular Burpee,"knee_dominant, core_flexion_ext, explosive_plyometric","knee_dominant, horizontal_push, core_anti_movement, explosive_plyometric",3,"лишние: horizontal_push, core_anti_movement; пропущены: core_flexion_ext"
+31,Holman Kettlebell Up to Elbow Down,core_anti_movement,explosive_plyometric,2,лишние: explosive_plyometric; пропущены: core_anti_movement
+61,Dumbbell Get-Up Sit-Up,"core_flexion_ext, core_anti_movement","core_flexion_ext, rotation_spiral",2,лишние: rotation_spiral; пропущены: core_anti_movement
+142,Holman Seated Killer Abs Overhead Press,"vertical_push, core_anti_movement","vertical_push, core_flexion_ext",2,лишние: core_flexion_ext; пропущены: core_anti_movement
+221,Lower Back Curl,core_flexion_ext,mobility_stretch,2,лишние: mobility_stretch; пропущены: core_flexion_ext
+358,HM Dead Bug,core_anti_movement,core_flexion_ext,2,лишние: core_flexion_ext; пропущены: core_anti_movement
+567,Hang from bar,vertical_pull,mobility_stretch,2,лишние: mobility_stretch; пропущены: vertical_pull
+681,Lateral cone hop,"knee_dominant, explosive_plyometric","carry_locomotion, explosive_plyometric",2,лишние: carry_locomotion; пропущены: knee_dominant
+1038,FYR2 Push-Up-Breakdancer-Shoulder-Tap Complex,"horizontal_push, core_anti_movement, rotation_spiral",core_anti_movement,2,"пропущены: horizontal_push, rotation_spiral"
+1282,Medicine ball duck walk,"knee_dominant, carry_locomotion","carry_locomotion, explosive_plyometric",2,лишние: explosive_plyometric; пропущены: knee_dominant
+1415,Barbell pull-over to press,"horizontal_push, vertical_pull","vertical_pull, local_isolation",2,лишние: local_isolation; пропущены: horizontal_push

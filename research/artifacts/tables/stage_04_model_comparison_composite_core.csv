@@ -1,0 +1,6 @@
+﻿model,label,macro_f1,micro_f1,latency_single_ms,autonomy,composite
+TF-IDF + LogReg | Enriched (Text-only),TF-IDF + LogReg (Enriched Text-only),0.8726760238341393,0.8745910577971646,4.4619520000014745,1.0,0.8310464908847576
+Frozen bge-small-en-v1.5 + MLP | Enriched (Text+Meta),Frozen bge-small + MLP (Enriched Text+Meta),0.8428609935687462,0.8591065292096219,38.694640999995805,1.0,0.6673250183082837
+DeepSeek Zero-shot (LLM),DeepSeek V4.1 Flash 1017 (Zero-shot),0.9041575606413012,0.9122006841505133,2971.8,0.0,0.5435006400805349
+BERT-small | Enriched (Text+Meta) → ONNX,"BERT-small (Enriched Text+Meta, ONNX)",0.6501103422665403,0.6588735387885228,48.010965666665776,1.0,0.5417805660074984
+Colab T4: DistilBERT | Enriched (Text-only),Colab T4: DistilBERT (Enriched Text-only),0.8117168952830058,0.8120133481646273,,,

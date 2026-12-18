@@ -1,0 +1,11 @@
+{
+  "n_rows": 300,
+  "max_abs_diff": 5.088343810744078e-07,
+  "mean_abs_diff": 6.53275773412105e-08,
+  "p99_abs_diff": 2.488414562784593e-07,
+  "tol": 0.0001,
+  "passed": true,
+  "provider": "CPUExecutionProvider",
+  "opset": 17,
+  "onnx_size_mb": 115.173989
+}

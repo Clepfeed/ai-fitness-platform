@@ -1,0 +1,14 @@
+fastapi==0.165.0
+python-multipart==0.0.34
+uvicorn[standard]==0.54.0
+sqlalchemy==2.1.9
+alembic==1.20.1
+pg8000==1.31.6
+pydantic[email]==2.14.4
+pydantic-settings==2.16.3
+bcrypt==5.0.0
+python-jose[cryptography]==3.5.0
+pandas==3.1.1
+scikit-learn==1.9.1
+joblib==1.6.0
+numpy==2.4.6

@@ -1,0 +1,32 @@
+# Research-окружение (Python 3.11)
+pandas==2.2.1
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.5.2
+joblib==1.6.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+seaborn==0.13.2
+Pillow==11.0.0
+
+# Transformers / ONNX
+torch==2.15.0
+transformers==5.26.0
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.6.0
+sentence-transformers==6.3.0
+onnx==1.16.2
+onnxruntime==1.31.1
+
+# Данные / поиск / утилиты
+openpyxl==3.1.5
+ddgs==9.16.1
+requests==2.32.3
+rapidfuzz==3.10.1
+psutil==6.1.0
+
+# Инструменты разметки (annotator_app.py, batch_labeler.py)
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4

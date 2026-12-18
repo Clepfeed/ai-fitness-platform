@@ -1,0 +1,339 @@
+[
+  {
+    "requested": "Push-press",
+    "matched": "Push-press",
+    "note": "exact title",
+    "row_idx": 1795,
+    "desc_source": "original",
+    "desc_len": 348,
+    "true": [
+      "vertical_push",
+      "explosive_plyometric"
+    ],
+    "pred": [
+      "vertical_push",
+      "explosive_plyometric",
+      "horizontal_push"
+    ],
+    "fallback": false,
+    "probs": {
+      "vertical_push": 0.9561,
+      "explosive_plyometric": 0.6718,
+      "horizontal_push": 0.5468,
+      "knee_dominant": 0.2047,
+      "hip_dominant": 0.1234,
+      "carry_locomotion": 0.0957
+    },
+    "all_probs": {
+      "knee_dominant": 0.2047,
+      "hip_dominant": 0.1234,
+      "lunge_unilateral": 0.0686,
+      "horizontal_push": 0.5468,
+      "vertical_push": 0.9561,
+      "horizontal_pull": 0.026,
+      "vertical_pull": 0.0254,
+      "core_flexion_ext": 0.0245,
+      "core_anti_movement": 0.0673,
+      "rotation_spiral": 0.0482,
+      "carry_locomotion": 0.0957,
+      "explosive_plyometric": 0.6718,
+      "mobility_stretch": 0.0398,
+      "local_isolation": 0.093
+    },
+    "ms_per_call": 7.04,
+    "n_pred": 3
+  },
+  {
+    "requested": "Single-leg depth squat",
+    "matched": "Single-leg depth squat",
+    "note": "exact title",
+    "row_idx": 1775,
+    "desc_source": "original",
+    "desc_len": 342,
+    "true": [
+      "knee_dominant",
+      "lunge_unilateral"
+    ],
+    "pred": [
+      "knee_dominant",
+      "lunge_unilateral"
+    ],
+    "fallback": false,
+    "probs": {
+      "knee_dominant": 0.9362,
+      "lunge_unilateral": 0.8772,
+      "hip_dominant": 0.3427,
+      "explosive_plyometric": 0.1829,
+      "local_isolation": 0.0858,
+      "mobility_stretch": 0.0823
+    },
+    "all_probs": {
+      "knee_dominant": 0.9362,
+      "hip_dominant": 0.3427,
+      "lunge_unilateral": 0.8772,
+      "horizontal_push": 0.0147,
+      "vertical_push": 0.0295,
+      "horizontal_pull": 0.0511,
+      "vertical_pull": 0.033,
+      "core_flexion_ext": 0.0596,
+      "core_anti_movement": 0.052,
+      "rotation_spiral": 0.074,
+      "carry_locomotion": 0.0227,
+      "explosive_plyometric": 0.1829,
+      "mobility_stretch": 0.0823,
+      "local_isolation": 0.0858
+    },
+    "ms_per_call": 6.6916,
+    "n_pred": 2
+  },
+  {
+    "requested": "Sledgehammer swing",
+    "matched": "Sledgehammer swing",
+    "note": "exact title",
+    "row_idx": 96,
+    "desc_source": "original",
+    "desc_len": 309,
+    "true": [
+      "hip_dominant",
+      "explosive_plyometric"
+    ],
+    "pred": [
+      "explosive_plyometric",
+      "hip_dominant"
+    ],
+    "fallback": false,
+    "probs": {
+      "explosive_plyometric": 0.8255,
+      "hip_dominant": 0.644,
+      "core_flexion_ext": 0.3371,
+      "core_anti_movement": 0.2434,
+      "knee_dominant": 0.2003,
+      "carry_locomotion": 0.1418
+    },
+    "all_probs": {
+      "knee_dominant": 0.2003,
+      "hip_dominant": 0.644,
+      "lunge_unilateral": 0.1002,
+      "horizontal_push": 0.0391,
+      "vertical_push": 0.113,
+      "horizontal_pull": 0.0423,
+      "vertical_pull": 0.0437,
+      "core_flexion_ext": 0.3371,
+      "core_anti_movement": 0.2434,
+      "rotation_spiral": 0.0718,
+      "carry_locomotion": 0.1418,
+      "explosive_plyometric": 0.8255,
+      "mobility_stretch": 0.0613,
+      "local_isolation": 0.1104
+    },
+    "ms_per_call": 6.6466,
+    "n_pred": 2
+  },
+  {
+    "requested": "Dumbbell farmer's walk",
+    "matched": "Dumbbell farmer's walk",
+    "note": "exact title",
+    "row_idx": 1192,
+    "desc_source": "original",
+    "desc_len": 303,
+    "true": [
+      "core_anti_movement",
+      "carry_locomotion"
+    ],
+    "pred": [
+      "carry_locomotion",
+      "core_anti_movement"
+    ],
+    "fallback": false,
+    "probs": {
+      "carry_locomotion": 0.974,
+      "core_anti_movement": 0.8949,
+      "hip_dominant": 0.2556,
+      "explosive_plyometric": 0.1416,
+      "knee_dominant": 0.1386,
+      "vertical_push": 0.1045
+    },
+    "all_probs": {
+      "knee_dominant": 0.1386,
+      "hip_dominant": 0.2556,
+      "lunge_unilateral": 0.0621,
+      "horizontal_push": 0.0829,
+      "vertical_push": 0.1045,
+      "horizontal_pull": 0.058,
+      "vertical_pull": 0.033,
+      "core_flexion_ext": 0.0707,
+      "core_anti_movement": 0.8949,
+      "rotation_spiral": 0.0905,
+      "carry_locomotion": 0.974,
+      "explosive_plyometric": 0.1416,
+      "mobility_stretch": 0.0328,
+      "local_isolation": 0.0979
+    },
+    "ms_per_call": 8.5728,
+    "n_pred": 2
+  },
+  {
+    "requested": "Toe Touchers",
+    "matched": "Toe Touchers",
+    "note": "exact title",
+    "row_idx": 220,
+    "desc_source": "original",
+    "desc_len": 212,
+    "true": [
+      "core_flexion_ext"
+    ],
+    "pred": [
+      "core_flexion_ext"
+    ],
+    "fallback": false,
+    "probs": {
+      "core_flexion_ext": 0.97,
+      "rotation_spiral": 0.3032,
+      "core_anti_movement": 0.1627,
+      "knee_dominant": 0.0577,
+      "explosive_plyometric": 0.0575,
+      "local_isolation": 0.0362
+    },
+    "all_probs": {
+      "knee_dominant": 0.0577,
+      "hip_dominant": 0.0225,
+      "lunge_unilateral": 0.033,
+      "horizontal_push": 0.0304,
+      "vertical_push": 0.0315,
+      "horizontal_pull": 0.0315,
+      "vertical_pull": 0.022,
+      "core_flexion_ext": 0.97,
+      "core_anti_movement": 0.1627,
+      "rotation_spiral": 0.3032,
+      "carry_locomotion": 0.0311,
+      "explosive_plyometric": 0.0575,
+      "mobility_stretch": 0.0297,
+      "local_isolation": 0.0362
+    },
+    "ms_per_call": 6.7136,
+    "n_pred": 1
+  },
+  {
+    "requested": "FYR2 Banded Frog Pump",
+    "matched": "FYR2 Banded Frog Pump",
+    "note": "exact title",
+    "row_idx": 6,
+    "desc_source": "gemini_search",
+    "desc_len": 342,
+    "true": [
+      "hip_dominant"
+    ],
+    "pred": [
+      "hip_dominant"
+    ],
+    "fallback": false,
+    "probs": {
+      "hip_dominant": 0.8697,
+      "core_flexion_ext": 0.2597,
+      "core_anti_movement": 0.1798,
+      "mobility_stretch": 0.1772,
+      "explosive_plyometric": 0.1253,
+      "knee_dominant": 0.123
+    },
+    "all_probs": {
+      "knee_dominant": 0.123,
+      "hip_dominant": 0.8697,
+      "lunge_unilateral": 0.0511,
+      "horizontal_push": 0.0703,
+      "vertical_push": 0.0661,
+      "horizontal_pull": 0.0605,
+      "vertical_pull": 0.0378,
+      "core_flexion_ext": 0.2597,
+      "core_anti_movement": 0.1798,
+      "rotation_spiral": 0.0613,
+      "carry_locomotion": 0.0985,
+      "explosive_plyometric": 0.1253,
+      "mobility_stretch": 0.1772,
+      "local_isolation": 0.0936
+    },
+    "ms_per_call": 6.8476,
+    "n_pred": 1
+  },
+  {
+    "requested": "Incline Dumbbell Curl",
+    "matched": "Incline Dumbbell Curl - Gethin Variation",
+    "note": "exact title absent; used closest 'Incline Dumbbell Curl - Gethin Variation'",
+    "row_idx": 766,
+    "desc_source": "original",
+    "desc_len": 209,
+    "true": [
+      "local_isolation"
+    ],
+    "pred": [
+      "local_isolation"
+    ],
+    "fallback": false,
+    "probs": {
+      "local_isolation": 0.9827,
+      "horizontal_pull": 0.0607,
+      "horizontal_push": 0.06,
+      "core_anti_movement": 0.0528,
+      "hip_dominant": 0.0464,
+      "knee_dominant": 0.0463
+    },
+    "all_probs": {
+      "knee_dominant": 0.0463,
+      "hip_dominant": 0.0464,
+      "lunge_unilateral": 0.0291,
+      "horizontal_push": 0.06,
+      "vertical_push": 0.0221,
+      "horizontal_pull": 0.0607,
+      "vertical_pull": 0.0394,
+      "core_flexion_ext": 0.024,
+      "core_anti_movement": 0.0528,
+      "rotation_spiral": 0.0228,
+      "carry_locomotion": 0.0231,
+      "explosive_plyometric": 0.0163,
+      "mobility_stretch": 0.0078,
+      "local_isolation": 0.9827
+    },
+    "ms_per_call": 6.7315,
+    "n_pred": 1
+  },
+  {
+    "requested": "Barbell Ab Rollout - On Knees",
+    "matched": "Barbell Ab Rollout - On Knees",
+    "note": "exact title",
+    "row_idx": 9,
+    "desc_source": "original",
+    "desc_len": 383,
+    "true": [
+      "core_anti_movement"
+    ],
+    "pred": [
+      "core_anti_movement"
+    ],
+    "fallback": false,
+    "probs": {
+      "core_anti_movement": 0.8634,
+      "core_flexion_ext": 0.2059,
+      "hip_dominant": 0.1178,
+      "rotation_spiral": 0.1088,
+      "local_isolation": 0.1019,
+      "vertical_push": 0.1002
+    },
+    "all_probs": {
+      "knee_dominant": 0.0963,
+      "hip_dominant": 0.1178,
+      "lunge_unilateral": 0.0418,
+      "horizontal_push": 0.0641,
+      "vertical_push": 0.1002,
+      "horizontal_pull": 0.0516,
+      "vertical_pull": 0.0469,
+      "core_flexion_ext": 0.2059,
+      "core_anti_movement": 0.8634,
+      "rotation_spiral": 0.1088,
+      "carry_locomotion": 0.0542,
+      "explosive_plyometric": 0.0645,
+      "mobility_stretch": 0.0572,
+      "local_isolation": 0.1019
+    },
+    "ms_per_call": 7.267,
+    "n_pred": 1
+  }
+]

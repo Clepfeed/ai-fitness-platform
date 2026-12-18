@@ -1,0 +1,25 @@
+{
+  "model_name": "TF-IDF + LogReg | Enriched (Text-only)",
+  "input_mode": "Text-only",
+  "desc_field": "desc_effective",
+  "include_meta": false,
+  "text_template": "{Title}. {desc_effective}",
+  "thresholds": {
+    "knee_dominant": 0.61,
+    "hip_dominant": 0.53,
+    "lunge_unilateral": 0.59,
+    "horizontal_push": 0.4,
+    "vertical_push": 0.42,
+    "horizontal_pull": 0.53,
+    "vertical_pull": 0.57,
+    "core_flexion_ext": 0.79,
+    "core_anti_movement": 0.61,
+    "rotation_spiral": 0.57,
+    "carry_locomotion": 0.25,
+    "explosive_plyometric": 0.37,
+    "mobility_stretch": 0.45,
+    "local_isolation": 0.72
+  },
+  "min_one_label": true,
+  "artifact_sha256": "db1658015ffe00df34158cdae32a408662f208099ed0b512afe40fde9838b22d"
+}

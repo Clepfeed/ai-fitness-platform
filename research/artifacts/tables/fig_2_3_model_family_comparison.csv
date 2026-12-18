@@ -1,0 +1,21 @@
+﻿family,level,model,macro_f1,micro_f1
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),1,TF-IDF + LogReg | Enriched (Text-only),0.8726760238341393,0.8745910577971646
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),1,TF-IDF + LightGBM | Enriched (Text+Meta),0.858461932257882,0.86368843069874
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),1,TF-IDF + LogReg | Raw (Text-only),0.8429102575666679,0.8584371460928653
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),2A,Frozen bge-small-en-v1.5 + MLP | Enriched (Text+Meta),0.8428609935687462,0.8591065292096219
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),2A,Frozen bge-small-en-v1.5 + MLP | Enriched (Text-only),0.8282050140252986,0.8393063583815029
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),1,TF-IDF + LogReg | Enriched (Text+Meta),0.8205579877536852,0.8268156424581006
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),1,TF-IDF + LogReg | Raw (Text+Meta),0.8196080747188147,0.8322147651006712
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),2A,Frozen bge-small-en-v1.5 + LogReg | Enriched (Text+Meta),0.8033217404173563,0.8132596685082873
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),1,TF-IDF + ClassifierChain | Enriched (Text+Meta),0.8025204537850336,0.8156424581005587
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),2A,Frozen bge-small-en-v1.5 + LogReg | Enriched (Text-only),0.7997191439193869,0.8081896551724138
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),2B,BERT-small | Enriched (Text+Meta) → ONNX,0.6501103422665403,0.6588735387885228
+ЛОКАЛЬНЫЕ МОДЕЛИ (CPU),2B,BERT-small | Enriched (Text-only),0.6229563000880124,0.6471226927252985
+ОБЛАЧНЫЕ МОДЕЛИ (GOOGLE COLAB T4),2B-colab,Colab T4: DistilBERT | Enriched (Text-only),0.8117168952830058,0.8120133481646273
+ОБЛАЧНЫЕ МОДЕЛИ (GOOGLE COLAB T4),2B-colab,Colab T4: DistilBERT | Enriched (Text+Meta),0.8040792587858412,0.8149829738933031
+ОБЛАЧНЫЕ МОДЕЛИ (GOOGLE COLAB T4),2B-colab,Colab T4: distilroberta-base | Enriched (Text+Meta),0.7788878255156694,0.7932960893854749
+ОБЛАЧНЫЕ МОДЕЛИ (GOOGLE COLAB T4),2B-colab,Colab T4: distilroberta-base | Enriched (Text-only),0.7465074216887331,0.78300803673938
+ОБЛАЧНЫЕ МОДЕЛИ (GOOGLE COLAB T4),2B-colab,Colab T4: BERT-small | Enriched (Text+Meta),0.7007443052899168,0.7093821510297483
+ОБЛАЧНЫЕ МОДЕЛИ (GOOGLE COLAB T4),2B-colab,Colab T4: BERT-small | Enriched (Text-only),0.6712001021590294,0.6913294797687861
+ЯЗЫКОВЫЕ МОДЕЛИ (DEEPSEEK API),3,DeepSeek Zero-shot (LLM),0.9041575606413012,0.9122006841505133
+ЯЗЫКОВЫЕ МОДЕЛИ (DEEPSEEK API),3,DeepSeek Few-shot (LLM),0.8959801368087534,0.9138920780711826

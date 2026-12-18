@@ -1,0 +1,444 @@
+{
+  "meta": {
+    "random_seed": 42,
+    "n_resamples": 1000,
+    "ci_level": 95.0,
+    "n_rows": 300,
+    "bootstrap": "paired percentile bootstrap по строкам gold_test",
+    "models": [
+      {
+        "run_id": "1_tf-idf_classifierchain_enriched_text_meta",
+        "model": "TF-IDF + ClassifierChain | Enriched (Text+Meta)",
+        "path": "artifacts\\predictions\\1_tf-idf_classifierchain_enriched_text_meta\\predictions.csv"
+      },
+      {
+        "run_id": "1_tf-idf_lightgbm_enriched_text_meta",
+        "model": "TF-IDF + LightGBM | Enriched (Text+Meta)",
+        "path": "artifacts\\predictions\\1_tf-idf_lightgbm_enriched_text_meta\\predictions.csv"
+      },
+      {
+        "run_id": "1_tf-idf_logreg_enriched_text-only",
+        "model": "TF-IDF + LogReg | Enriched (Text-only)",
+        "path": "artifacts\\predictions\\1_tf-idf_logreg_enriched_text-only\\predictions.csv"
+      },
+      {
+        "run_id": "1_tf-idf_logreg_enriched_text_meta",
+        "model": "TF-IDF + LogReg | Enriched (Text+Meta)",
+        "path": "artifacts\\predictions\\1_tf-idf_logreg_enriched_text_meta\\predictions.csv"
+      },
+      {
+        "run_id": "1_tf-idf_logreg_raw_text-only",
+        "model": "TF-IDF + LogReg | Raw (Text-only)",
+        "path": "artifacts\\predictions\\1_tf-idf_logreg_raw_text-only\\predictions.csv"
+      },
+      {
+        "run_id": "1_tf-idf_logreg_raw_text_meta",
+        "model": "TF-IDF + LogReg | Raw (Text+Meta)",
+        "path": "artifacts\\predictions\\1_tf-idf_logreg_raw_text_meta\\predictions.csv"
+      },
+      {
+        "run_id": "2_bert-small_enriched_text-only",
+        "model": "BERT-small | Enriched (Text-only)",
+        "path": "artifacts\\predictions\\2_bert-small_enriched_text-only\\predictions.csv"
+      },
+      {
+        "run_id": "2_bert-small_enriched_text_meta",
+        "model": "BERT-small | Enriched (Text+Meta)",
+        "path": "artifacts\\predictions\\2_bert-small_enriched_text_meta\\predictions.csv"
+      },
+      {
+        "run_id": "2_frozen_bge-small-en-v1.5_logreg_enriched_text-only",
+        "model": "Frozen bge-small-en-v1.5 + LogReg | Enriched (Text-only)",
+        "path": "artifacts\\predictions\\2_frozen_bge-small-en-v1.5_logreg_enriched_text-only\\predictions.csv"
+      },
+      {
+        "run_id": "2_frozen_bge-small-en-v1.5_logreg_enriched_text_meta",
+        "model": "Frozen bge-small-en-v1.5 + LogReg | Enriched (Text+Meta)",
+        "path": "artifacts\\predictions\\2_frozen_bge-small-en-v1.5_logreg_enriched_text_meta\\predictions.csv"
+      },
+      {
+        "run_id": "2_frozen_bge-small-en-v1.5_mlp_enriched_text-only",
+        "model": "Frozen bge-small-en-v1.5 + MLP | Enriched (Text-only)",
+        "path": "artifacts\\predictions\\2_frozen_bge-small-en-v1.5_mlp_enriched_text-only\\predictions.csv"
+      },
+      {
+        "run_id": "2_frozen_bge-small-en-v1.5_mlp_enriched_text_meta",
+        "model": "Frozen bge-small-en-v1.5 + MLP | Enriched (Text+Meta)",
+        "path": "artifacts\\predictions\\2_frozen_bge-small-en-v1.5_mlp_enriched_text_meta\\predictions.csv"
+      },
+      {
+        "run_id": "3_deepseek_few-shot",
+        "model": "DeepSeek Few-shot (LLM)",
+        "path": "artifacts\\predictions\\3_deepseek_few-shot\\predictions.csv"
+      },
+      {
+        "run_id": "3_deepseek_zero-shot",
+        "model": "DeepSeek Zero-shot (LLM)",
+        "path": "artifacts\\predictions\\3_deepseek_zero-shot\\predictions.csv"
+      },
+      {
+        "run_id": "bert_small_text_meta",
+        "model": "Colab T4: BERT-small | Enriched (Text+Meta)",
+        "path": "artifacts\\stage4_neural_outputs\\runs\\bert_small_text_meta\\predictions.csv"
+      },
+      {
+        "run_id": "bert_small_text_only",
+        "model": "Colab T4: BERT-small | Enriched (Text-only)",
+        "path": "artifacts\\stage4_neural_outputs\\runs\\bert_small_text_only\\predictions.csv"
+      },
+      {
+        "run_id": "distilbert_text_meta",
+        "model": "Colab T4: DistilBERT | Enriched (Text+Meta)",
+        "path": "artifacts\\stage4_neural_outputs\\runs\\distilbert_text_meta\\predictions.csv"
+      },
+      {
+        "run_id": "distilbert_text_only",
+        "model": "Colab T4: DistilBERT | Enriched (Text-only)",
+        "path": "artifacts\\stage4_neural_outputs\\runs\\distilbert_text_only\\predictions.csv"
+      },
+      {
+        "run_id": "distilroberta_text_meta",
+        "model": "Colab T4: distilroberta-base | Enriched (Text+Meta)",
+        "path": "artifacts\\stage4_neural_outputs\\runs\\distilroberta_text_meta\\predictions.csv"
+      },
+      {
+        "run_id": "distilroberta_text_only",
+        "model": "Colab T4: distilroberta-base | Enriched (Text-only)",
+        "path": "artifacts\\stage4_neural_outputs\\runs\\distilroberta_text_only\\predictions.csv"
+      }
+    ]
+  },
+  "ci": [
+    {
+      "run_id": "3_deepseek_zero-shot",
+      "model": "DeepSeek Zero-shot (LLM)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.9041575606413012,
+      "micro_f1": 0.9122006841505131,
+      "macro_f1_lo": 0.8757491322029048,
+      "macro_f1_hi": 0.9281052780210143,
+      "micro_f1_lo": 0.890697206090936,
+      "micro_f1_hi": 0.9330382141505865,
+      "macro_f1_boot_mean": 0.9021039636602691,
+      "micro_f1_boot_mean": 0.9125386647429932
+    },
+    {
+      "run_id": "3_deepseek_few-shot",
+      "model": "DeepSeek Few-shot (LLM)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.8959801368087534,
+      "micro_f1": 0.9138920780711826,
+      "macro_f1_lo": 0.863279919170086,
+      "macro_f1_hi": 0.9213795888888605,
+      "micro_f1_lo": 0.89219644055877,
+      "micro_f1_hi": 0.9348858610358111,
+      "macro_f1_boot_mean": 0.8936390405849877,
+      "micro_f1_boot_mean": 0.9141745972604252
+    },
+    {
+      "run_id": "1_tf-idf_logreg_enriched_text-only",
+      "model": "TF-IDF + LogReg | Enriched (Text-only)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.8726760238341393,
+      "micro_f1": 0.8745910577971646,
+      "macro_f1_lo": 0.8431974137317165,
+      "macro_f1_hi": 0.896129077144734,
+      "micro_f1_lo": 0.8524555578612436,
+      "micro_f1_hi": 0.8982365393069439,
+      "macro_f1_boot_mean": 0.8699560527775996,
+      "micro_f1_boot_mean": 0.8746227998579369
+    },
+    {
+      "run_id": "1_tf-idf_lightgbm_enriched_text_meta",
+      "model": "TF-IDF + LightGBM | Enriched (Text+Meta)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.858461932257882,
+      "micro_f1": 0.86368843069874,
+      "macro_f1_lo": 0.8220427817350948,
+      "macro_f1_hi": 0.8850965764027876,
+      "micro_f1_lo": 0.8347983087116171,
+      "micro_f1_hi": 0.8901355011793981,
+      "macro_f1_boot_mean": 0.8550983767310766,
+      "micro_f1_boot_mean": 0.8634396634599025
+    },
+    {
+      "run_id": "1_tf-idf_logreg_raw_text-only",
+      "model": "TF-IDF + LogReg | Raw (Text-only)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.8429102575666679,
+      "micro_f1": 0.8584371460928653,
+      "macro_f1_lo": 0.7995676546455789,
+      "macro_f1_hi": 0.8719728009672113,
+      "micro_f1_lo": 0.8275065847891371,
+      "micro_f1_hi": 0.8866213151927438,
+      "macro_f1_boot_mean": 0.8387728619753182,
+      "micro_f1_boot_mean": 0.8578132466418742
+    },
+    {
+      "run_id": "2_frozen_bge-small-en-v1.5_mlp_enriched_text_meta",
+      "model": "Frozen bge-small-en-v1.5 + MLP | Enriched (Text+Meta)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.8428609935687462,
+      "micro_f1": 0.8591065292096219,
+      "macro_f1_lo": 0.7991373244157455,
+      "macro_f1_hi": 0.8734110440003856,
+      "micro_f1_lo": 0.8292655147508194,
+      "micro_f1_hi": 0.8861374794989236,
+      "macro_f1_boot_mean": 0.8392940888956952,
+      "micro_f1_boot_mean": 0.859213519901004
+    },
+    {
+      "run_id": "2_frozen_bge-small-en-v1.5_mlp_enriched_text-only",
+      "model": "Frozen bge-small-en-v1.5 + MLP | Enriched (Text-only)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.8282050140252986,
+      "micro_f1": 0.8393063583815029,
+      "macro_f1_lo": 0.7880072208865735,
+      "macro_f1_hi": 0.8606139071657534,
+      "micro_f1_lo": 0.8087056128293242,
+      "micro_f1_hi": 0.8676348929326113,
+      "macro_f1_boot_mean": 0.8246660708055619,
+      "micro_f1_boot_mean": 0.8393245221621407
+    },
+    {
+      "run_id": "1_tf-idf_logreg_enriched_text_meta",
+      "model": "TF-IDF + LogReg | Enriched (Text+Meta)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.8205579877536852,
+      "micro_f1": 0.8268156424581006,
+      "macro_f1_lo": 0.7806348426452802,
+      "macro_f1_hi": 0.8506523272333882,
+      "micro_f1_lo": 0.7973475353519017,
+      "micro_f1_hi": 0.8562236143428197,
+      "macro_f1_boot_mean": 0.8170948617351712,
+      "micro_f1_boot_mean": 0.8269310629908438
+    },
+    {
+      "run_id": "1_tf-idf_logreg_raw_text_meta",
+      "model": "TF-IDF + LogReg | Raw (Text+Meta)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.8196080747188147,
+      "micro_f1": 0.8322147651006712,
+      "macro_f1_lo": 0.779700361731852,
+      "macro_f1_hi": 0.8507291044105143,
+      "micro_f1_lo": 0.8022138364779874,
+      "micro_f1_hi": 0.8617975129423067,
+      "macro_f1_boot_mean": 0.8163728910775464,
+      "micro_f1_boot_mean": 0.8326279863566151
+    },
+    {
+      "run_id": "distilbert_text_only",
+      "model": "Colab T4: DistilBERT | Enriched (Text-only)",
+      "source": "colab",
+      "n": 300,
+      "macro_f1": 0.8117168952830058,
+      "micro_f1": 0.8120133481646273,
+      "macro_f1_lo": 0.7751509555140642,
+      "macro_f1_hi": 0.8406592398944952,
+      "micro_f1_lo": 0.7819383259911894,
+      "micro_f1_hi": 0.8404940145582502,
+      "macro_f1_boot_mean": 0.8080383466767441,
+      "micro_f1_boot_mean": 0.8117671876737034
+    },
+    {
+      "run_id": "distilbert_text_meta",
+      "model": "Colab T4: DistilBERT | Enriched (Text+Meta)",
+      "source": "colab",
+      "n": 300,
+      "macro_f1": 0.8040792587858412,
+      "micro_f1": 0.8149829738933031,
+      "macro_f1_lo": 0.7657690505035811,
+      "macro_f1_hi": 0.8339094666224878,
+      "micro_f1_lo": 0.7867373364685492,
+      "micro_f1_hi": 0.8424910605382847,
+      "macro_f1_boot_mean": 0.8008896770223614,
+      "micro_f1_boot_mean": 0.8153425813058234
+    },
+    {
+      "run_id": "2_frozen_bge-small-en-v1.5_logreg_enriched_text_meta",
+      "model": "Frozen bge-small-en-v1.5 + LogReg | Enriched (Text+Meta)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.8033217404173563,
+      "micro_f1": 0.8132596685082873,
+      "macro_f1_lo": 0.7655119111153842,
+      "macro_f1_hi": 0.8330876672130814,
+      "micro_f1_lo": 0.7852307236782168,
+      "micro_f1_hi": 0.8407391660611307,
+      "macro_f1_boot_mean": 0.8005106519689962,
+      "micro_f1_boot_mean": 0.8139587862580931
+    },
+    {
+      "run_id": "1_tf-idf_classifierchain_enriched_text_meta",
+      "model": "TF-IDF + ClassifierChain | Enriched (Text+Meta)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.8025204537850336,
+      "micro_f1": 0.8156424581005587,
+      "macro_f1_lo": 0.7600482983670909,
+      "macro_f1_hi": 0.8372035649681646,
+      "micro_f1_lo": 0.7854509646847451,
+      "micro_f1_hi": 0.8468508419727931,
+      "macro_f1_boot_mean": 0.7995232448251895,
+      "micro_f1_boot_mean": 0.8161569778813857
+    },
+    {
+      "run_id": "2_frozen_bge-small-en-v1.5_logreg_enriched_text-only",
+      "model": "Frozen bge-small-en-v1.5 + LogReg | Enriched (Text-only)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.7997191439193869,
+      "micro_f1": 0.8081896551724138,
+      "macro_f1_lo": 0.7652112733016921,
+      "macro_f1_hi": 0.8276026015413288,
+      "micro_f1_lo": 0.7835154735365929,
+      "micro_f1_hi": 0.8342224335907696,
+      "macro_f1_boot_mean": 0.7968837581354592,
+      "micro_f1_boot_mean": 0.8086237155491051
+    },
+    {
+      "run_id": "distilroberta_text_meta",
+      "model": "Colab T4: distilroberta-base | Enriched (Text+Meta)",
+      "source": "colab",
+      "n": 300,
+      "macro_f1": 0.7788878255156694,
+      "micro_f1": 0.7932960893854749,
+      "macro_f1_lo": 0.7388451007137979,
+      "macro_f1_hi": 0.8105703383566402,
+      "micro_f1_lo": 0.7662377543259296,
+      "micro_f1_hi": 0.8219209537140431,
+      "macro_f1_boot_mean": 0.7757922725663078,
+      "micro_f1_boot_mean": 0.7940939958269765
+    },
+    {
+      "run_id": "distilroberta_text_only",
+      "model": "Colab T4: distilroberta-base | Enriched (Text-only)",
+      "source": "colab",
+      "n": 300,
+      "macro_f1": 0.7465074216887331,
+      "micro_f1": 0.78300803673938,
+      "macro_f1_lo": 0.7036401693011043,
+      "macro_f1_hi": 0.7771082258199612,
+      "micro_f1_lo": 0.7514719767782263,
+      "micro_f1_hi": 0.8166550619959689,
+      "macro_f1_boot_mean": 0.7427979259509742,
+      "micro_f1_boot_mean": 0.7833324445199649
+    },
+    {
+      "run_id": "bert_small_text_meta",
+      "model": "Colab T4: BERT-small | Enriched (Text+Meta)",
+      "source": "colab",
+      "n": 300,
+      "macro_f1": 0.7007443052899168,
+      "micro_f1": 0.7093821510297483,
+      "macro_f1_lo": 0.6597270900813155,
+      "macro_f1_hi": 0.7349788742260919,
+      "micro_f1_lo": 0.6763353768908785,
+      "micro_f1_hi": 0.74224405186625,
+      "macro_f1_boot_mean": 0.6961199238418885,
+      "micro_f1_boot_mean": 0.709560437358608
+    },
+    {
+      "run_id": "bert_small_text_only",
+      "model": "Colab T4: BERT-small | Enriched (Text-only)",
+      "source": "colab",
+      "n": 300,
+      "macro_f1": 0.6712001021590294,
+      "micro_f1": 0.6913294797687861,
+      "macro_f1_lo": 0.6260890788148639,
+      "macro_f1_hi": 0.7088762466340771,
+      "micro_f1_lo": 0.6546318823139574,
+      "micro_f1_hi": 0.7310513036164844,
+      "macro_f1_boot_mean": 0.666771191097271,
+      "micro_f1_boot_mean": 0.6918204911967263
+    },
+    {
+      "run_id": "2_bert-small_enriched_text_meta",
+      "model": "BERT-small | Enriched (Text+Meta)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.6501103422665403,
+      "micro_f1": 0.6588735387885228,
+      "macro_f1_lo": 0.6051813223822542,
+      "macro_f1_hi": 0.6867167241271442,
+      "micro_f1_lo": 0.6247355256861977,
+      "micro_f1_hi": 0.6928841203180142,
+      "macro_f1_boot_mean": 0.6457062915733811,
+      "micro_f1_boot_mean": 0.6593884325152992
+    },
+    {
+      "run_id": "2_bert-small_enriched_text-only",
+      "model": "BERT-small | Enriched (Text-only)",
+      "source": "local",
+      "n": 300,
+      "macro_f1": 0.6229563000880124,
+      "micro_f1": 0.6471226927252985,
+      "macro_f1_lo": 0.5789018769278392,
+      "macro_f1_hi": 0.6619328926235422,
+      "micro_f1_lo": 0.6109626861157875,
+      "micro_f1_hi": 0.6859141791044776,
+      "macro_f1_boot_mean": 0.6187271222854343,
+      "micro_f1_boot_mean": 0.6475515207814503
+    }
+  ],
+  "latency": [
+    {
+      "n": 300,
+      "mean_ms": 4.002662333393043,
+      "p50_ms": 4.0136000025086105,
+      "p95_ms": 4.760805002661073,
+      "p99_ms": 5.077628005383303,
+      "min_ms": 3.0346999992616475,
+      "max_ms": 5.386099997849669,
+      "model": "TF-IDF + LogReg | Enriched (Text-only)",
+      "runtime": "scikit-learn Pipeline (predict_proba)",
+      "batch_size": 1,
+      "warmup": 20,
+      "includes_tokenization": true,
+      "threads": 8,
+      "artifact_mb": 2.34655
+    },
+    {
+      "n": 300,
+      "mean_ms": 34.134187333280956,
+      "p50_ms": 34.50830000292626,
+      "p95_ms": 44.34968499954266,
+      "p99_ms": 46.786602999927695,
+      "min_ms": 16.036199995141942,
+      "max_ms": 53.493699997488875,
+      "model": "Frozen bge-small-en-v1.5 + MLP | Enriched (Text+Meta)",
+      "runtime": "sentence-transformers encode + sklearn MLP predict_proba",
+      "batch_size": 1,
+      "warmup": 20,
+      "includes_tokenization": true,
+      "threads": 8,
+      "artifact_mb": 1.500503,
+      "encoder_cold_start_s": 3.722357800004829
+    },
+    {
+      "n": 300,
+      "mean_ms": 10.721445666689155,
+      "p50_ms": 9.370550000312505,
+      "p95_ms": 21.75566999721924,
+      "p99_ms": 32.623204996416334,
+      "min_ms": 6.62430000375025,
+      "max_ms": 49.9948999931803,
+      "model": "BERT-small",
+      "runtime": "onnxruntime 1.31.1 / CPUExecutionProvider",
+      "batch_size": 1,
+      "warmup": 20,
+      "includes_tokenization": true,
+      "threads": 8,
+      "onnx_size_mb": 115.173989
+    }
+  ]
+}

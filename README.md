@@ -291,6 +291,7 @@ ai-fitness-platform/
 
 ## Documentation
 
+- [**Project Wiki**](https://github.com/Clepfeed/ai-fitness-platform/wiki) — full development story (2025 MVP → 2026 SaaS → 2026 NLP module), coursework conclusions, experiments, tests, and reproducibility.
 - [`docs/QUICK_START.md`](docs/QUICK_START.md) — concise setup, verification, and troubleshooting guide.
 - [`docs/TESTING_AND_CI.md`](docs/TESTING_AND_CI.md) — test suites, coverage, database preparation, and CI workflows.
 - [`docs/BACKUP_AND_RESTORE.md`](docs/BACKUP_AND_RESTORE.md) — local backup/restore practices and omitted artifacts.

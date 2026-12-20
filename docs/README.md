@@ -1,6 +1,6 @@
 # Documentation Index
 
-Welcome to the documentation for the AI Fitness Platform monorepo. The root [`README.md`](../README.md) is the primary portfolio overview; the files here provide deeper operational details.
+Welcome to the documentation for the AI Fitness Platform monorepo. The root [`README.md`](../README.md) is the primary portfolio overview; the files here provide deeper operational details. For the full development history, coursework conclusions, experiment details, and testing overview, see the [**Project Wiki**](https://github.com/Clepfeed/ai-fitness-platform/wiki).
 
 ## Guides
 

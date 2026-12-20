@@ -57,7 +57,7 @@ This mapping connects the curated research artifacts in this repository to thesi
 | Exercise and admin API | [`backend/app/api/endpoints/`](../backend/app/api/endpoints/) |
 | Pattern-aware TemplateEngine | [`research/reports/stage_05_integration_report.md`](../research/reports/stage_05_integration_report.md), [`backend/app/services/template_engine.py`](../backend/app/services/template_engine.py) |
 | 600-profile simulation | [`research/reports/stage_05_integration_report.md`](../research/reports/stage_05_integration_report.md), [`stage_05_integration_summary.csv`](../research/artifacts/tables/stage_05_integration_summary.csv) |
-| UI implementation | [`frontend/src/`](../frontend/src/) and UI screenshot placeholders in [`docs/images/`](images/) |
+| UI implementation | [`frontend/src/`](../frontend/src/) and UI screenshots in [`docs/images/`](images/) |
 
 ### Conclusion
 

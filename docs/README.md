@@ -27,7 +27,11 @@ The diagrams embedded in the root README are stored in [`docs/images/`](images/)
 - [`fig_er_data_model.png`](images/fig_er_data_model.png)
 - [`model_comparison_f1_composite_main.png`](images/model_comparison_f1_composite_main.png)
 - [`ablation_raw_vs_enriched.png`](images/ablation_raw_vs_enriched.png)
-- UI screenshot placeholders: [`ui_generator.png`](images/ui_generator.png), [`ui_admin.png`](images/ui_admin.png)
+- UI screenshots captured from the running app with demo accounts:
+  [`ui_generator.png`](images/ui_generator.png), [`ui_generator_full.png`](images/ui_generator_full.png), [`ui_generator_plan.png`](images/ui_generator_plan.png),
+  [`ui_profile.png`](images/ui_profile.png), [`ui_login.png`](images/ui_login.png), [`ui_register.png`](images/ui_register.png),
+  [`ui_admin.png`](images/ui_admin.png), [`ui_admin_editor.png`](images/ui_admin_editor.png),
+  [`ui_admin_difficulty.png`](images/ui_admin_difficulty.png), [`ui_admin_settings.png`](images/ui_admin_settings.png)
 
 ## Repository Checks
 

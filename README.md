@@ -115,12 +115,24 @@ The preferred-pattern mode intentionally trades some balance for user preference
 
 ## UI Preview
 
-> The repository intentionally ships lightweight placeholders for UI screenshots. Run the application locally and replace these files with real captures; no user data or personal account information should appear in screenshots.
+The screenshots below were captured from the running application using demo accounts; they contain no personal data.
 
-| Workout generator | Admin panel |
+| Workout generator | Admin exercise catalogue |
 | --- | --- |
-| ![Workout generator UI placeholder](docs/images/ui_generator.png) | ![Admin panel UI placeholder](docs/images/ui_admin.png) |
-| `docs/images/ui_generator.png` — generated plan, pattern chips, preferences | `docs/images/ui_admin.png` — exercise catalogue and human verification |
+| ![Workout generator](docs/images/ui_generator.png) | ![Admin exercise catalogue](docs/images/ui_admin.png) |
+| Settings, preferred movement patterns, and generated plan with model confidence badges | Exercise catalogue filtered by movement pattern; tags show model predictions |
+
+| Workout plan and cooldown | Pattern editor (admin) |
+| --- | --- |
+| ![Workout plan](docs/images/ui_generator_plan.png) | ![Pattern editor](docs/images/ui_admin_editor.png) |
+| Full plan with movement-pattern chips, skip/rating controls, and mobility cooldown | `PatternEditor`: add or remove patterns, confirm manually, or reclassify with the model |
+
+| Profile and workout history | Sign-in page |
+| --- | --- |
+| ![Profile](docs/images/ui_profile.png) | ![Sign-in page](docs/images/ui_login.png) |
+| Workout history with expandable plans and skipped exercises | JWT sign-in form (`ui_register.png` for registration) |
+
+Additional screenshots: [`ui_generator_full.png`](docs/images/ui_generator_full.png) (full generator page), [`ui_register.png`](docs/images/ui_register.png) (registration), [`ui_admin_difficulty.png`](docs/images/ui_admin_difficulty.png) (difficulty words), [`ui_admin_settings.png`](docs/images/ui_admin_settings.png) (algorithm weights).
 
 ---
 

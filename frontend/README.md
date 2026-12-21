@@ -42,7 +42,7 @@ Open <http://localhost:3000>.
 | `pnpm build` | Production build |
 | `pnpm start` | Run the production build |
 | `pnpm lint` | ESLint checks |
-| `pnpm test` | Vitest test suite (37 tests) |
+| `pnpm test` | Vitest test suite (40 tests) |
 | `pnpm test:coverage` | Vitest with coverage (CI threshold 60%) |
 | `pnpm test:watch` | Vitest watch mode |
 

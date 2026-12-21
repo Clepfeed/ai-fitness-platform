@@ -62,6 +62,9 @@ def get_exercises_dataframe(db: Session, use_cache: bool = True) -> pd.DataFrame
         data.append(row)
 
     df = pd.DataFrame(data)
+    # desc в БД nullable: pandas превращает None в NaN, а Pydantic v2 не
+    # принимает NaN для строковых полей ответа. Нормализуем пропуски заранее.
+    df["Desc"] = df["Desc"].fillna("")
 
     # 1. Загружаем слова-модификаторы из БД
     diff_words = db.query(DifficultyLevelWord).all()

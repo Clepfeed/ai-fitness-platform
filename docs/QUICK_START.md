@@ -100,11 +100,11 @@ Expected output after a full seed: `2909 4421 7c1f0a2b9d4e`.
 ## 5. Run Tests
 
 ```bash
-# Backend: 191 pytest cases, coverage gate 80%
+# Backend: 194 pytest cases, coverage gate 80%
 cd backend
 pytest -q --cov=app --cov-branch --cov-report=term-missing
 
-# Frontend: 37 Vitest tests
+# Frontend: 40 Vitest tests
 cd ../frontend
 pnpm lint
 pnpm test:coverage

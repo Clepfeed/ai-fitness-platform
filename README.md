@@ -141,8 +141,8 @@ Additional screenshots: [`ui_generator_full.png`](docs/images/ui_generator_full.
 
 | Suite | Tests | Tooling | Coverage / scope |
 | --- | ---: | --- | --- |
-| Backend | **191** pytest cases | pytest, PostgreSQL, FastAPI TestClient | **89%** line coverage; CI gate ≥ 80% |
-| Frontend | **37** Vitest tests | Vitest, jsdom, React Testing Library | **62%** line coverage; CI gate ≥ 60% |
+| Backend | **194** pytest cases | pytest, PostgreSQL, FastAPI TestClient | **90.8%** line coverage; CI gate ≥ 80% |
+| Frontend | **40** Vitest tests | Vitest, jsdom, React Testing Library | **62%** line coverage; CI gate ≥ 60% |
 | Research | **15** pytest tests | pytest | Metrics, thresholds, input builders, split invariants |
 | E2E | **6** Playwright scenarios | Chromium in CI / Edge on Windows | Auth, generator, workout flow, profile guard, admin |
 
@@ -195,8 +195,8 @@ python scripts/check_repo.py
 
 | Workflow | Scope |
 | --- | --- |
-| Backend CI | PostgreSQL 17, 191 pytest cases, coverage ≥ 80%, Alembic migration job |
-| Frontend CI | ESLint, 37 Vitest tests with coverage ≥ 60%, production build |
+| Backend CI | PostgreSQL 17, 194 pytest cases, coverage ≥ 80%, Alembic migration job |
+| Frontend CI | ESLint, 40 Vitest tests with coverage ≥ 60%, production build |
 | Repository checks | Research tests, dataset/documentation integrity, `git diff --check` |
 | E2E | PostgreSQL 17, backend/frontend startup, 6 Playwright smoke scenarios |
 

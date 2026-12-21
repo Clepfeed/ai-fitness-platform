@@ -1,4 +1,5 @@
-﻿from datetime import timezone
+﻿import math
+from datetime import timezone
 
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session, selectinload
@@ -15,21 +16,44 @@ from app.services.template_engine import TemplateEngine
 router = APIRouter()
 
 
+def _safe_text(value, default: str = "") -> str:
+    """Преобразует значение в строку, заменяя None/NaN на default."""
+    if value is None:
+        return default
+    if isinstance(value, float) and math.isnan(value):
+        return default
+    return str(value)
+
+
+def _optional_text(value) -> str | None:
+    """Преобразует значение в Optional[str], заменяя None/NaN на None."""
+    if value is None:
+        return None
+    if isinstance(value, float) and math.isnan(value):
+        return None
+    return str(value)
+
+
 def _patterns_for_response(row) -> list[dict]:
     details = row.get("Movement_Pattern_Details")
     if isinstance(details, (list, tuple)):
-        return [
-            {
-                "pattern": item.get("pattern", ""),
-                "confidence": float(item.get("confidence", 0.0)),
+        patterns = []
+        for item in details:
+            if not isinstance(item, dict) or not item.get("pattern"):
+                continue
+            patterns.append({
+                "pattern": str(item["pattern"]),
+                "confidence": float(item.get("confidence", 0.0) or 0.0),
                 "is_verified": bool(item.get("is_verified", False)),
-            }
-            for item in details
-            if item.get("pattern")
-        ]
+            })
+        return patterns
+    patterns = row.get("Movement_Patterns")
+    if not isinstance(patterns, (list, tuple, set)):
+        return []
     return [
-        {"pattern": pattern, "confidence": 0.0, "is_verified": False}
-        for pattern in (row.get("Movement_Patterns") or [])
+        {"pattern": str(pattern), "confidence": 0.0, "is_verified": False}
+        for pattern in patterns
+        if pattern
     ]
 
 
@@ -116,38 +140,41 @@ def generate_workout_plan(
 
             plan_list.append({
                 "id": item.id,
-                "title": row.get("Title", ""),
-                "desc": row.get("Desc", ""),
-                "desc_source": row.get("Desc_Source"),
-                "body_part": row.get("BodyPart", ""),
-                "equipment": row.get("Equipment", ""),
-                "type": row.get("Type", ""),
-                "slot_type": row.get("Slot_Type", ""),
+                "title": _safe_text(row.get("Title")),
+                "desc": _safe_text(row.get("Desc")),
+                "desc_source": _optional_text(row.get("Desc_Source")),
+                "body_part": _safe_text(row.get("BodyPart")),
+                "equipment": _safe_text(row.get("Equipment")),
+                "type": _safe_text(row.get("Type")),
+                "slot_type": _safe_text(row.get("Slot_Type")),
                 "movement_patterns": _patterns_for_response(row),
             })
 
+        # Заминку в БД не пишем, отдаём только в ответе.
+        cooldown_list = []
+        if not result["cooldown"].empty:
+            for r in result["cooldown"].to_dict("records"):
+                cooldown_list.append({
+                    "id": r.get("id", 0),
+                    "title": _safe_text(r.get("Title")),
+                    "desc": _safe_text(r.get("Desc")),
+                    "desc_source": _optional_text(r.get("Desc_Source")),
+                    "body_part": _safe_text(r.get("BodyPart")),
+                    "equipment": _safe_text(r.get("Equipment"), "Body Only"),
+                    "type": _safe_text(r.get("Type"), "Stretching"),
+                    "slot_type": _safe_text(r.get("Slot_Type"), "Растяжка (Cool-down)"),
+                    "movement_patterns": _patterns_for_response(r),
+                })
+
+        # Валидируем ответ до commit: при ошибке сериализации не должно
+        # оставаться «осиротевшей» записи истории тренировки.
+        response = WorkoutResponse(error=False, plan=plan_list, cooldown=cooldown_list)
         db.commit()
     except Exception:
         db.rollback()
         raise HTTPException(status_code=500, detail="Не удалось сохранить тренировку")
 
-    # Заминку в БД не пишем, отдаем только в ответе
-    cooldown_list = []
-    if not result["cooldown"].empty:
-        for r in result["cooldown"].to_dict("records"):
-            cooldown_list.append({
-                "id": r.get("id", 0),
-                "title": r.get("Title", ""),
-                "desc": r.get("Desc", ""),
-                "desc_source": r.get("Desc_Source"),
-                "body_part": r.get("BodyPart", ""),
-                "equipment": r.get("Equipment", "Body Only"),
-                "type": r.get("Type", "Stretching"),
-                "slot_type": r.get("Slot_Type", "Растяжка (Cool-down)"),
-                "movement_patterns": _patterns_for_response(r),
-            })
-
-    return WorkoutResponse(error=False, plan=plan_list, cooldown=cooldown_list)
+    return response
 
 
 @router.post("/feedback")

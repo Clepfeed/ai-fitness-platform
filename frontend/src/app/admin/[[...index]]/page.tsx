@@ -1,10 +1,11 @@
 'use client';
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import axios from 'axios';
 import { API_URL } from '@/lib/api';
+import { legacyAdminPathToHash } from '@/components/admin/adminRouting';
 
 const AdminApp = dynamic(() => import('@/components/admin/AdminApp'), { ssr: false });
 
@@ -12,7 +13,19 @@ type AccessStatus = 'checking' | 'allowed' | 'denied';
 
 export default function AdminPage() {
   const router = useRouter();
+  const pathname = usePathname();
   const [status, setStatus] = useState<AccessStatus>('checking');
+
+  useEffect(() => {
+    const target = legacyAdminPathToHash(
+      pathname,
+      window.location.search,
+      window.location.hash,
+    );
+    if (target) {
+      window.location.replace(target);
+    }
+  }, [pathname]);
 
   useEffect(() => {
     const token = localStorage.getItem('token');

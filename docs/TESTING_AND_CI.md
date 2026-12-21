@@ -4,8 +4,8 @@
 
 | Suite | Tests | Tooling | Coverage / scope |
 | --- | ---: | --- | --- |
-| Backend | **191** pytest cases | pytest, PostgreSQL, FastAPI TestClient | **89%** lines; CI gate **80%** |
-| Frontend | **37** Vitest tests | Vitest 5, jsdom, React Testing Library, user-event | **62%** lines; CI gate **60%** |
+| Backend | **194** pytest cases | pytest, PostgreSQL, FastAPI TestClient | **90.8%** lines; CI gate **80%** |
+| Frontend | **40** Vitest tests | Vitest 5, jsdom, React Testing Library, user-event | **62%** lines; CI gate **60%** |
 | Research | **15** pytest tests | pytest | Metrics, thresholds, text builders, split invariants |
 | E2E | **6** Playwright scenarios | Chromium in CI / Edge on Windows | Auth, generator, workout, profile guard, admin |
 
@@ -137,8 +137,8 @@ Scenarios:
 
 | Workflow | File | What it does |
 | --- | --- | --- |
-| Backend CI | `.github/workflows/backend-ci.yml` | PostgreSQL 17, 191 pytest cases + coverage ≥ 80%, separate Alembic migration job |
-| Frontend CI | `.github/workflows/frontend-ci.yml` | ESLint, 37 Vitest tests + coverage ≥ 60%, production build |
+| Backend CI | `.github/workflows/backend-ci.yml` | PostgreSQL 17, 194 pytest cases + coverage ≥ 80%, separate Alembic migration job |
+| Frontend CI | `.github/workflows/frontend-ci.yml` | ESLint, 40 Vitest tests + coverage ≥ 60%, production build |
 | Repository checks | `.github/workflows/repo-checks.yml` | 15 research tests, `scripts/check_repo.py`, `git diff --check` |
 | E2E | `.github/workflows/e2e.yml` | PostgreSQL 17, 6 Playwright smoke scenarios against real backend/frontend |
 

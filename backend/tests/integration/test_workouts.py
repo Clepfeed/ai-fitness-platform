@@ -84,6 +84,62 @@ def test_generate_returns_plan_and_saves_history(client, auth_headers):
     assert items[0]["exercises"][0]["skipped"] is False
 
 
+def test_generate_with_exercise_without_description(client, auth_headers):
+    """Регрессия BUG-001: desc IS NULL не должен приводить к HTTP 500."""
+    payload = {
+        "target_muscles": ["Chest", "Middle Back"],
+        "duration": 60,
+        "user_level_str": "Intermediate",
+        "equipment": ["Dumbbell"],
+        "injuries": ["Knee (Колени)"],
+        "preferred_patterns": [
+            "horizontal_pull",
+            "vertical_pull",
+            "core_anti_movement",
+        ],
+    }
+
+    response = client.post(
+        "/api/workouts/generate", json=payload, headers=auth_headers
+    )
+    assert response.status_code == 200, response.text
+    body = response.json()
+    assert body["error"] is False
+
+    exercise = next(
+        item
+        for item in body["plan"]
+        if item["title"] == "MetaBurn Bent-Over Renegade Row"
+    )
+    assert exercise["desc"] == ""
+
+    history = client.get("/api/workouts/history", headers=auth_headers).json()
+    assert len(history) == 1
+    assert history[0]["exercises_count"] == len(body["plan"])
+
+
+def test_generate_rolls_back_history_when_response_validation_fails(
+    client, auth_headers, monkeypatch
+):
+    """Ошибка сериализации ответа не должна оставлять запись в истории."""
+    import app.api.endpoints.workouts as workouts_module
+
+    class FailingResponse:
+        def __init__(self, *args, **kwargs):
+            raise RuntimeError("response validation failed")
+
+    with monkeypatch.context() as patch:
+        patch.setattr(workouts_module, "WorkoutResponse", FailingResponse)
+        response = client.post(
+            "/api/workouts/generate", json=BASE_REQUEST, headers=auth_headers
+        )
+
+    assert response.status_code == 500
+    history = client.get("/api/workouts/history", headers=auth_headers)
+    assert history.status_code == 200
+    assert history.json() == []
+
+
 def test_generate_with_preferred_patterns(client, auth_headers):
     baseline = client.post(
         "/api/workouts/generate", json=BASE_REQUEST, headers=auth_headers

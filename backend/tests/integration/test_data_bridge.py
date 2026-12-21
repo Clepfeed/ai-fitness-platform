@@ -44,6 +44,19 @@ def test_invalidation_forces_reload(db_session):
     assert first is not second
 
 
+def test_null_desc_is_normalized_to_empty_string(db_session, exercise_factory):
+    exercise_factory(
+        title="ZZZ null description test",
+        desc=None,
+    )
+    invalidate_exercises_cache()
+
+    frame = get_exercises_dataframe(db_session)
+    row = frame[frame["Title"] == "ZZZ null description test"].iloc[0]
+    assert row["Desc"] == ""
+    assert not isinstance(row["Desc"], float)
+
+
 def test_difficulty_word_modifier_is_applied(db_session, exercise_factory):
     exercise_factory(
         title="ZZZ plyo test movement",

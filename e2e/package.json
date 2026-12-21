@@ -2,6 +2,7 @@
   "name": "ai-fitness-e2e",
   "version": "0.1.0",
   "private": true,
+  "license": "AGPL-3.0-only",
   "scripts": {
     "test": "playwright test",
     "test:headed": "playwright test --headed",

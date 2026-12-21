@@ -10,6 +10,7 @@
 [![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.9-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![Playwright](https://img.shields.io/badge/Playwright-1.56-2EAD33?style=flat-square&logo=playwright&logoColor=white)](https://playwright.dev/)
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 
 AI Fitness is a full-stack SaaS-style application for personalized workout generation. It combines a cold-start content recommender, a safety-aware template engine, and a machine-learning classifier that labels exercises by movement pattern. The platform includes a Next.js user experience, a react-admin back office for human-in-the-loop verification, a FastAPI backend, PostgreSQL persistence, and a reproducible ML research pipeline.
 
@@ -316,4 +317,8 @@ ai-fitness-platform/
 
 ## License
 
-Released under the [MIT License](LICENSE). Copyright © 2026 Alexey Shamyna.
+The original source code in this repository is licensed under the [GNU Affero General Public License v3.0](LICENSE) (`AGPL-3.0-only`). Copyright © 2026 Alexey Shamyna.
+
+You are free to test, study, modify, and contribute to the project (including via pull requests), provided that any derivative work is distributed under the same license and its complete corresponding source code is made available, including when the work is offered to users over a network (AGPL-3.0 Section 13).
+
+Commercial or closed-source use outside the terms of AGPL-3.0 is prohibited without separate permission from the author.

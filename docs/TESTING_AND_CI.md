@@ -4,10 +4,10 @@
 
 | Suite | Tests | Tooling | Coverage / scope |
 | --- | ---: | --- | --- |
-| Backend | **194** pytest cases | pytest, PostgreSQL, FastAPI TestClient | **90.8%** lines; CI gate **80%** |
-| Frontend | **40** Vitest tests | Vitest 5, jsdom, React Testing Library, user-event | **62%** lines; CI gate **60%** |
+| Backend | **194** pytest cases | pytest, PostgreSQL, FastAPI TestClient | **90.8%** lines (**88.3%** with branches); CI gate **80%** |
+| Frontend | **40** Vitest tests | Vitest 5, jsdom, React Testing Library, user-event | **63.3%** lines; CI gate **60%** |
 | Research | **15** pytest tests | pytest | Metrics, thresholds, text builders, split invariants |
-| E2E | **6** Playwright scenarios | Chromium in CI / Edge on Windows | Auth, generator, workout, profile guard, admin |
+| E2E | **6** Playwright scenarios | Chromium in CI / Edge on Windows | Auth, generator, guest prompt, workout, profile guard, admin |
 
 All suites live in this monorepo and are exercised by the workflows in `.github/workflows/`.
 
@@ -128,10 +128,11 @@ On Windows, Playwright uses the installed **Microsoft Edge** (`channel: 'msedge'
 Scenarios:
 
 1. Home page, workout form, guest links.
-2. Registration → login → user name in Header.
-3. Workout generation → movement patterns → cooldown → skip → history.
+2. Guest is prompted to log in before generating a workout.
+3. Registration → login → user name in Header.
 4. Guest profile redirects to login.
-5. Admin opens the exercise catalogue.
+5. Workout generation → movement patterns → cooldown → skip → history.
+6. Admin opens the exercise catalogue.
 
 ## GitHub Actions
 

@@ -14,6 +14,8 @@
 
 AI Fitness is a full-stack SaaS-style application for personalized workout generation. It combines a cold-start content recommender, a safety-aware template engine, and a machine-learning classifier that labels exercises by movement pattern. The platform includes a Next.js user experience, a react-admin back office for human-in-the-loop verification, a FastAPI backend, PostgreSQL persistence, and a reproducible ML research pipeline.
 
+> **Impact at a glance:** **−39.2%** duplicate movement patterns and **−95.9%** adjacent pattern repeats across 1,800 simulated plans · **0.8727** Macro-F1 on `gold_test` · **4.01 ms** p50 CPU latency · **2.24 MiB** model artifact · **255** automated tests.
+
 ---
 
 ## Table of Contents
@@ -76,10 +78,10 @@ The full benchmark evaluates **20 configurations** across sparse text baselines,
 
 `composite = 0.60 × Macro-F1 + 0.30 × 1 / (1 + latency_ms / 10) + 0.10 × autonomy`
 
-| Model | Level | Macro-F1 | Example-F1 | CPU latency (single, p50) | Artifact size | Composite | Role |
+| Model | Level | Macro-F1 | Example-F1 | CPU latency (single; p50, mean) | Artifact size | Composite | Role |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| **TF-IDF + LogReg · Enriched (Text-only)** | L1 | **0.8727** | **0.8811** | **4.0 ms** (mean 4.46 ms) | 2.24 MiB | **0.8310** | **Selected for production** |
-| TF-IDF + LogReg · Raw (Text-only) | L1 | 0.8429 | 0.8610 | 4.21 ms (mean) | 2.01 MiB | 0.8169 | Raw-text ablation |
+| **TF-IDF + LogReg · Enriched (Text-only)** | L1 | **0.8727** | **0.8811** | **4.01 ms** (mean 4.46 ms) | 2.24 MiB | **0.8310** | **Selected for production** |
+| TF-IDF + LogReg · Raw (Text-only) | L1 | 0.8429 | 0.8610 | mean 4.21 ms | 2.01 MiB | 0.8169 | Raw-text ablation |
 | Frozen bge-small-en-v1.5 + MLP · Enriched (Text+Meta) | L2A | 0.8429 | 0.8783 | 34.5 ms | 1.43 MiB head | 0.6673 | Semantic baseline |
 | DistilBERT · Enriched (Text-only) | L2B (Colab T4) | 0.8117 | 0.8254 | — (GPU run) | 110 MiB checkpoint | — | GPU experiment, no ONNX |
 | BERT-small · Enriched (Text+Meta) → ONNX | L2B | 0.6501 | 0.6679 | 9.4 ms (mean 48.01 ms) | 115.2 MiB | 0.5418 | ONNX proof of concept |
@@ -141,10 +143,10 @@ Additional screenshots: [`ui_generator_full.png`](docs/images/ui_generator_full.
 
 | Suite | Tests | Tooling | Coverage / scope |
 | --- | ---: | --- | --- |
-| Backend | **194** pytest cases | pytest, PostgreSQL, FastAPI TestClient | **90.8%** line coverage; CI gate ≥ 80% |
-| Frontend | **40** Vitest tests | Vitest, jsdom, React Testing Library | **62%** line coverage; CI gate ≥ 60% |
+| Backend | **194** pytest cases | pytest, PostgreSQL, FastAPI TestClient | **90.8%** line coverage (**88.3%** with branches); CI gate ≥ 80% |
+| Frontend | **40** Vitest tests | Vitest, jsdom, React Testing Library | **63.3%** line coverage; CI gate ≥ 60% |
 | Research | **15** pytest tests | pytest | Metrics, thresholds, input builders, split invariants |
-| E2E | **6** Playwright scenarios | Chromium in CI / Edge on Windows | Auth, generator, workout flow, profile guard, admin |
+| E2E | **6** Playwright scenarios | Chromium in CI / Edge on Windows | Auth, generator, guest prompt, workout flow, profile guard, admin |
 
 All four suites are present in this monorepo; CI mirrors the local commands below.
 
